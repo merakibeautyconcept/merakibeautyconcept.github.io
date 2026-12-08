@@ -27,9 +27,8 @@ import GoogleMap from '@/components/GoogleMap';
 import WhatsAppButton from '@/components/WhatsAppButton';
 
 const HERO_IMAGES = [
-  "https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1920&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1521590832167-7bfcfaa6362f?q=80&w=1920&auto=format&fit=crop",
-  "https://images.unsplash.com/photo-1600948836101-f9ffda59d250?q=80&w=1920&auto=format&fit=crop"
+  "/assets/banner.jpg",
+  "/assets/banner2.jpeg"
 ];
 
 export default function Home() {
@@ -194,10 +193,24 @@ export default function Home() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
             {[
-              { icon: Sparkles, title: "Unhas de Luxo", desc: "Não vendemos unhas, entregamos experiência e cuidado premium com as melhores técnicas do mercado." },
-              { icon: Palette, title: "Coloração Intencional", desc: "Cores que respeitam sua individualidade, realçando sua beleza natural com produtos de alto padrão." },
-              { icon: Flower2, title: "Experiência Sensorial", desc: "Tratamentos que envolvem todos os sentidos em um ambiente minimalista e sofisticado." },
-              { icon: BadgeCheck, title: "Estética Refinada", desc: "Procedimentos personalizados com foco em resultados naturais e excelência técnica absoluta." }
+              { image: "/assets/serviços - outros.jpeg", title: "Manicure Essencial", desc: "Cutilagem com brocas e esmaltação tradicional. 40 a 60 min.", price: "R$ 40" },
+              { image: "/assets/serviços - outros.jpeg", title: "Pedicure Essencial", desc: "Cutilagem com brocas e esmaltação tradicional. 40 a 60 min.", price: "R$ 60" },
+              { image: "/assets/Blindagem flex.jpeg", title: "Blindagem em Gel", desc: "Fortalecimento flexível para proteger suas unhas contra quebras, mantendo o aspecto saudável e natural. Base fina de gel estrutural, com durabilidade de até 30 dias. 1h a 3h.", price: "R$ 80" },
+              { image: "/assets/serviços - outros.jpeg", title: "Banho em Gel", desc: "Uma camada protetora de gel sobre a unha natural, garantindo brilho duradouro e alta resistência. 1h a 3h.", price: "R$ 100" },
+              { image: "/assets/Alongamento em gel.jpeg", title: "Alongamento Natural", desc: "Alongamento sofisticado, leve e de aspecto extremamente natural, moldado sob medida para valorizar a harmonia de suas mãos. 2h a 3h.", price: "R$ 180" },
+              { image: "/assets/alongamento petit.jpeg", title: "Alongamento Petit", desc: "Uma versão delicada e mais curta, perfeita para quem busca elegância sutil e praticidade no dia a dia.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Manutenção do Gel", desc: "Cuidado periódico essencial para reajustar a estrutura, repor o gel crescido e renovar a beleza das suas unhas.", price: "R$ 130" },
+              { image: "/assets/serviços - outros.jpeg", title: "Remoção do Gel", desc: "Retirada segura e profissional do alongamento, preservando integralmente a saúde e integridade da sua unha natural.", price: "R$ 30" },
+              { image: "/assets/Blindagem flex.jpeg", title: "Cutilagem com Brocas", desc: "Cutilagem de alta precisão com brocas finas, proporcionando um acabamento impecável, limpo e duradouro.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Spa Quartzo Rosa Moment", desc: "Experiência sensorial e aromática: jelly spa ou escalda-pés Quartzo Rosa, reflexologia, hidratação, cutilagem, esmaltação tradicional e presente exclusivo Quartzo Rosa. 1h a 2h.", price: "R$ 160" },
+              { image: "/assets/serviços - outros.jpeg", title: "Spa Experiência Meraki", desc: "A experiência sensorial completa do Meraki: spa dos pés, relaxamento e cuidado.", price: "R$ 140" },
+              { image: "/assets/serviços - outros.jpeg", title: "Podal Premium", desc: "Cutilagem, esmaltação tradicional, esfoliação, hidratação e óleo nutritivo. 40 a 60 min.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Plástica dos Pés", desc: "Remoção de calosidades com lixamento técnico e químico. 40 a 60 min.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Remoção de calosidades", desc: "Remoção de calosidades e ressecamento podal.", price: "R$ 60" },
+              { image: "/assets/serviços - outros.jpeg", title: "Escalda Pés", desc: "Relaxamento e cuidado dos pés. 15 a 30 min.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Jelly Spa", desc: "Spa dos pés com jelly. 15 a 30 min.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Reflexologia", desc: "Reflexologia podal relaxante. 15 a 30 min.", price: "Consulte" },
+              { image: "/assets/serviços - outros.jpeg", title: "Hidratação e Esfoliação", desc: "Hidratação e esfoliação dos pés. 15 a 30 min.", price: "Consulte" }
             ].map((service, idx) => (
               <motion.div 
                 key={idx}
@@ -208,13 +221,21 @@ export default function Home() {
                 whileHover={{ y: -10, transition: { duration: 0.2 } }}
                 className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500"
               >
-                <div className="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-primary transition-all duration-500 rotate-3 group-hover:rotate-0">
-                  <service.icon className="text-primary group-hover:text-background-dark w-8 h-8 transition-colors" />
+                <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
+                  <Image
+                    alt={service.title}
+                    className="object-cover"
+                    src={service.image}
+                    fill
+                    referrerPolicy="no-referrer"
+                    unoptimized
+                  />
                 </div>
                 <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
                 <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
                   {service.desc}
                 </p>
+                <p className="text-primary font-black text-lg mt-6">{service.price}</p>
               </motion.div>
             ))}
           </motion.div>
@@ -236,13 +257,12 @@ export default function Home() {
               <Image 
                 alt="Equipe Meraki Beauty Concept" 
                 className="object-cover" 
-                src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=800&auto=format&fit=crop"
+                src="/assets/sobre-meraki.jpeg"
                 fill
                 referrerPolicy="no-referrer"
                 unoptimized
               />
               <div className="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300">
-                <p className="text-white font-bold text-center px-4">Substitua esta imagem pela foto da equipe que você enviou</p>
               </div>
             </div>
             <motion.div 
@@ -252,8 +272,8 @@ export default function Home() {
               transition={{ delay: 0.5, type: "spring" }}
               className="absolute -bottom-10 -right-6 bg-primary p-8 md:p-10 rounded-3xl z-20 shadow-2xl"
             >
-              <p className="text-background-dark font-black text-4xl md:text-5xl">15+</p>
-              <p className="text-background-dark/80 font-bold text-xs md:text-sm uppercase tracking-tighter">Anos de Experiência</p>
+              <p className="text-background-dark font-black text-4xl md:text-5xl">5,0</p>
+              <p className="text-background-dark/80 font-bold text-xs md:text-sm uppercase tracking-tighter">Avaliação no Google</p>
             </motion.div>
           </motion.div>
           
@@ -270,6 +290,9 @@ export default function Home() {
             </p>
             <p className="text-base md:text-lg text-slate-300 mb-10 leading-relaxed">
               Nosso propósito é elevar a autoestima através de um cuidado sofisticado, natural e intencional. Acreditamos que o verdadeiro luxo está na forma como as pessoas se sentem acolhidas, valorizadas e em paz consigo mesmas.
+            </p>
+            <p className="text-base md:text-lg text-slate-300 mb-10 leading-relaxed">
+              Fundadoras: <a className="text-primary font-bold hover:underline" href="https://www.instagram.com/tatiannefreitas_" target="_blank" rel="noopener noreferrer">Tatianne Freitas</a> e <a className="text-primary font-bold hover:underline" href="https://www.instagram.com/ashley.matos_" target="_blank" rel="noopener noreferrer">Ashaley Matos</a>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="flex items-center gap-3">
@@ -297,24 +320,16 @@ export default function Home() {
             whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1, type: "spring" }}
-            className="relative aspect-video rounded-[3rem] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] group cursor-pointer"
+            className="relative aspect-video rounded-[3rem] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] group"
           >
-            <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-all duration-700 flex items-center justify-center z-20">
-              <motion.div 
-                whileHover={{ scale: 1.2 }}
-                className="w-20 h-20 md:w-28 md:h-28 bg-primary rounded-full flex items-center justify-center text-background-dark shadow-2xl"
-              >
-                <Play className="w-10 h-10 md:w-14 md:h-14 ml-1.5 fill-current" />
-              </motion.div>
-            </div>
-            <Image 
-              alt="Salon Preview" 
-              className="object-cover z-0 transition-transform duration-1000 group-hover:scale-110" 
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXUDembLbF7drKtxH3MtNJ5Mz6rfEVnJLf8frRyJviifJWbOsxhmawqzOdk7bWJqNp4yu8w6siLGKBon_3kHwuFN0hrtaHgGV0BRAyWkExQp_1WMBvoXNfAHvhoglD784O9Abj82OGeNf7NNvd16Mkh69M5Abs6PGFRHqb3LV-koPJDYKyJ4kxlm6gxxF0BDKuJ4NO7__l6KriWX7wK_ogQR8_fmJ6HTCPnyea6aev49mOMcP4nrGhw0Vlcfnltb7p2EJ7CtffBI9z"
-              fill
-              referrerPolicy="no-referrer"
+            <video
+              className="absolute inset-0 w-full h-full object-cover z-0"
+              src="/assets/espaco meraki.mp4"
+              poster="/assets/banner2.jpeg"
+              controls
+              playsInline
             />
-            <div className="absolute bottom-0 left-0 right-0 p-10 md:p-14 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10">
+            <div className="absolute bottom-0 left-0 right-0 p-10 md:p-14 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10 pointer-events-none">
               <h4 className="text-white text-2xl md:text-4xl font-black mb-2">Conheça nosso espaço</h4>
               <p className="text-white/70 text-base md:text-lg">Uma experiência sensorial completa em Mossoró.</p>
             </div>
@@ -338,9 +353,9 @@ export default function Home() {
           
           <div className="grid md:grid-cols-3 gap-8 md:gap-12">
             {[
-              { name: "Mariana Costa", role: "Cliente VIP", initial: "MC", text: "O melhor salão de Mossoró, sem dúvidas. Fiz luzes com a equipe e o resultado superou todas as minhas expectativas. Atendimento impecável!" },
-              { name: "Juliana Silva", role: "Cliente Mensal", initial: "JS", text: "Ambiente luxuoso e acolhedor. Os profissionais são extremamente capacitados e usam produtos de primeiríssima qualidade. Recomendo muito!", featured: true },
-              { name: "Ana Ferreira", role: "Cliente Fiel", initial: "AF", text: "A estética facial da Meraki Beauty Concept transformou minha pele. Um cuidado único que não encontrei em nenhum outro lugar de Mossoró." }
+              { name: "Erica Daiana", role: "Cliente — Avaliação no Google", initial: "ED", text: "Maravilhoso atendimento, saí relaxada, um verdadeiro spa, amei 🥰" },
+              { name: "Monyque Tavares", role: "Cliente — Avaliação no Google", initial: "MT", text: "O melhor salão de Mossoró. Atendimento vip, um verdadeiro momento para se conectar consigo mesmo e viver uma imersão de bons momentos. Técnicas exclusivas para cada demanda. A Meraki é um sentimento que todos merecem sentir!!", featured: true },
+              { name: "Duda Salvador", role: "Cliente — Avaliação no Google", initial: "DS", text: "Serviço impecável e atendimento excelente, superou todas as minhas expectativas, recomendo de olhos fechados sempre!!! ❤️" }
             ].map((testimonial, idx) => (
               <motion.div 
                 key={idx}
@@ -403,9 +418,10 @@ export default function Home() {
             <h3 className="text-4xl md:text-5xl font-black mb-12 text-white">Onde Estamos</h3>
             <div className="space-y-10">
               {[
-                { icon: MapPin, title: "Endereço", content: "Rua Lopes Trovão, Mossoró - RN, 59600-000", link: null },
+                { icon: MapPin, title: "Endereço", content: "Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN, 59606-040", link: null },
                 { icon: Phone, title: "Telefone", content: "+55 (84) 9 8765-8021", link: "tel:55084987658021" },
-                { icon: Clock, title: "Horário", content: "Terça - Sábado: 09:00 - 19:00", link: null }
+                { icon: MessageCircle, title: "E-mail", content: "contato@merakibeautyconcept.com.br", link: "mailto:contato@merakibeautyconcept.com.br" },
+                { icon: Clock, title: "Horário", content: "Domingo a sábado: 07:00 - 21:00", link: null }
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start gap-6 group">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary transition-all duration-500">
@@ -492,7 +508,7 @@ export default function Home() {
             </div>
           </div>
           <div className="text-center pt-12 border-t border-white/5 text-white/40 text-sm">
-            <p>© 2024 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
+            <p>© 2026 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
             <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
           </div>
         </div>

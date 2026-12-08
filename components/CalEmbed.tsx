@@ -49,7 +49,7 @@ export default function CalEmbed() {
       window.Cal.ns.studio("inline", {
         elementOrSelector: "#my-cal-inline-studio",
         config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
-        calLink: "daniel-cabral/studio",
+        calLink: "meraki-beauty-concept/atendimentos",
       });
 
       window.Cal.ns.studio("ui", { hideEventTypeDetails: false, layout: "month_view" });
