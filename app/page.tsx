@@ -14,6 +14,7 @@ import {
   MapPin, 
   Phone, 
   Clock, 
+  Wallet,
   Map as MapIcon, 
   Instagram, 
   Facebook,
@@ -189,7 +190,7 @@ export default function Home() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
             {[
-              { image: "/assets/manicure-essencial.jpg", title: "Manicure Essencial", desc: "Cutilagem com brocas, esmaltação tradicional e hidratação das cutículas: o cuidado completo para mãos bonitas e bem cuidadas. Tempo estimado: 30 min a 1h.", price: "R$ 40" },
+              { image: "/assets/manicure-essencial.jpg", title: "Manicure Essencial", tagline: "Uma experiência de cuidado e beleza para suas mãos.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 40,00" },
               { image: "/assets/serviços - outros.jpeg", title: "Pedicure Essencial", desc: "Cutilagem com brocas e esmaltação tradicional. 40 a 60 min.", price: "R$ 60" },
               { image: "/assets/Blindagem flex.jpeg", title: "Blindagem em Gel", desc: "Fortalecimento flexível para proteger suas unhas contra quebras, mantendo o aspecto saudável e natural. Base fina de gel estrutural, com durabilidade de até 30 dias. 1h a 3h.", price: "R$ 80" },
               { image: "/assets/serviços - outros.jpeg", title: "Banho em Gel", desc: "Uma camada protetora de gel sobre a unha natural, garantindo brilho duradouro e alta resistência. 1h a 3h.", price: "R$ 100" },
@@ -228,10 +229,47 @@ export default function Home() {
                   />
                 </div>
                 <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
-                <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
-                  {service.desc}
-                </p>
-                <p className="text-primary font-black text-lg mt-6">{service.price}</p>
+                {"includes" in service && service.includes ? (
+                  <>
+                    <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
+                      {service.tagline}
+                    </p>
+                    <div className="border-t border-slate-200 dark:border-white/10 mt-6 pt-6">
+                      <p className="font-bold text-slate-900 dark:text-white mb-3">O que está incluso</p>
+                      <ul className="space-y-2">
+                        {service.includes.map((item, i) => (
+                          <li key={i} className="flex items-start gap-2 text-slate-600 dark:text-slate-400 text-sm md:text-base">
+                            <span className="text-primary">•</span>
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                    <div className="border-t border-slate-200 dark:border-white/10 mt-6 pt-6 space-y-4">
+                      <div className="flex items-center gap-3">
+                        <Clock className="w-5 h-5 text-slate-400 shrink-0" />
+                        <div>
+                          <p className="font-bold text-slate-900 dark:text-white">Duração</p>
+                          <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base">{service.duration}</p>
+                        </div>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <Wallet className="w-5 h-5 text-slate-400 shrink-0" />
+                        <div>
+                          <p className="font-bold text-slate-900 dark:text-white">Investimento</p>
+                          <p className="text-primary font-black text-lg">{service.price}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                ) : (
+                  <>
+                    <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
+                      {service.desc}
+                    </p>
+                    <p className="text-primary font-black text-lg mt-6">{service.price}</p>
+                  </>
+                )}
               </motion.div>
             ))}
           </motion.div>
