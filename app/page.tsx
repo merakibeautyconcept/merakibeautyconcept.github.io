@@ -199,7 +199,7 @@ export default function Home() {
               { image: "/assets/alongamento petit.jpeg", title: "Alongamento Petit", desc: "Uma versão delicada e mais curta, perfeita para quem busca elegância sutil e praticidade no dia a dia.", price: "Consulte" },
               { image: "/assets/serviços - outros.jpeg", title: "Manutenção do Gel", desc: "Cuidado periódico essencial para reajustar a estrutura, repor o gel crescido e renovar a beleza das suas unhas.", price: "R$ 130" },
               { image: "/assets/serviços - outros.jpeg", title: "Remoção do Gel", desc: "Retirada segura e profissional do alongamento, preservando integralmente a saúde e integridade da sua unha natural.", price: "R$ 30" },
-              { image: "/assets/Blindagem flex.jpeg", title: "Cutilagem com Brocas", desc: "Cutilagem de alta precisão com brocas finas, proporcionando um acabamento impecável, limpo e duradouro.", price: "Consulte" },
+              { video: "/assets/cutilagem-com-brocas.mp4", title: "Cutilagem com Brocas", tagline: "Cutícula limpa, sem alicate e sem cortes.", includes: ["Cutilagem com brocas", "Sem alicate e sem cortes"], duration: "15 a 30 minutos", price: "R$ 30,00" },
               { image: "/assets/serviços - outros.jpeg", title: "Spa Quartzo Rosa Moment", desc: "Experiência sensorial e aromática: jelly spa ou escalda-pés Quartzo Rosa, reflexologia, hidratação, cutilagem, esmaltação tradicional e presente exclusivo Quartzo Rosa. 1h a 2h.", price: "R$ 160" },
               { image: "/assets/serviços - outros.jpeg", title: "Spa Experiência Meraki", desc: "A experiência sensorial completa do Meraki: spa dos pés, relaxamento e cuidado.", price: "R$ 140" },
               { image: "/assets/serviços - outros.jpeg", title: "Podal Premium", desc: "Cutilagem, esmaltação tradicional, esfoliação, hidratação e óleo nutritivo. 40 a 60 min.", price: "Consulte" },
@@ -219,7 +219,18 @@ export default function Home() {
                 whileHover={{ y: -10, transition: { duration: 0.2 } }}
                 className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500"
               >
-                {"image" in service && service.image ? (
+                {"video" in service && service.video ? (
+                  <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
+                    <video
+                      className="absolute inset-0 w-full h-full object-cover"
+                      src={service.video}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                    />
+                  </div>
+                ) : "image" in service && service.image ? (
                   <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
                     <Image
                       alt={service.title}
