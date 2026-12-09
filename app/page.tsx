@@ -190,6 +190,7 @@ export default function Home() {
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
           >
             {[
+              { title: "Esmaltação Tradicional", tagline: "Troca rápida do esmalte para renovar a cor.", includes: ["Troca do esmalte tradicional (mãos ou pés)"], duration: "15 a 30 minutos", price: "R$ 20,00" },
               { image: "/assets/manicure-essencial.jpg", title: "Manicure Essencial", tagline: "Uma experiência de cuidado e beleza para suas mãos.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 40,00" },
               { image: "/assets/pedicure-essencial.jpg", title: "Pedicure Essencial", tagline: "Uma experiência de cuidado e beleza para seus pés.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 60,00" },
               { image: "/assets/Blindagem flex.jpeg", title: "Blindagem em Gel", desc: "Fortalecimento flexível para proteger suas unhas contra quebras, mantendo o aspecto saudável e natural. Base fina de gel estrutural, com durabilidade de até 30 dias. 1h a 3h.", price: "R$ 80" },
@@ -218,16 +219,18 @@ export default function Home() {
                 whileHover={{ y: -10, transition: { duration: 0.2 } }}
                 className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500"
               >
-                <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
-                  <Image
-                    alt={service.title}
-                    className="object-cover"
-                    src={service.image}
-                    fill
-                    referrerPolicy="no-referrer"
-                    unoptimized
-                  />
-                </div>
+                {"image" in service && service.image ? (
+                  <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
+                    <Image
+                      alt={service.title}
+                      className="object-cover"
+                      src={service.image}
+                      fill
+                      referrerPolicy="no-referrer"
+                      unoptimized
+                    />
+                  </div>
+                ) : null}
                 <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
                 {"includes" in service && service.includes ? (
                   <>
