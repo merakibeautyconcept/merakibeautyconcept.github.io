@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Calendar, MessageCircle, Instagram, Facebook, Music2, Sparkles } from 'lucide-react';
+import { Calendar, MessageCircle, Instagram, Facebook, Music2 } from 'lucide-react';
 
 const LINKS = [
   {
@@ -38,17 +38,15 @@ export default function LinksPage() {
   return (
     <div className="min-h-screen bg-background-dark flex flex-col items-center px-4 py-16">
       <div className="w-full max-w-md flex flex-col items-center text-center">
-        <div className="relative w-28 h-28 rounded-full overflow-hidden mb-6 border-2 border-primary/40">
-          <Image
-            alt="Meraki Beauty Concept"
-            className="object-cover"
-            src="/assets/logo-white.png"
-            fill
-            unoptimized
-          />
-        </div>
+        <Image
+          alt="Meraki Beauty Concept"
+          className="h-auto w-52 md:w-64 mb-6"
+          src="/assets/logo-white.png"
+          width={866}
+          height={266}
+          priority
+        />
         <div className="flex items-center gap-2 mb-2">
-          <Sparkles className="text-primary w-6 h-6" />
           <h1 className="text-2xl font-black tracking-tighter uppercase text-white">
             Meraki <span className="text-primary">Beauty Concept</span>
           </h1>

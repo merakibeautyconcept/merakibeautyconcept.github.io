@@ -49,7 +49,7 @@ const jsonLd = {
     addressCountry: 'BR',
   },
   telephone: '+55-84-98765-8021',
-  email: 'contato@merakibeautyconcept.com.br',
+  email: 'merakibeautconcept@gmail.com',
   openingHours: 'Su-Sa 07:00-21:00',
   url: 'https://merakibeautyconcept.com.br',
   sameAs: [

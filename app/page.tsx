@@ -5,7 +5,6 @@ import { useState, useEffect } from 'react';
 import { 
   Scissors, 
   Palette, 
-  Sparkles, 
   Flower2, 
   BadgeCheck, 
   Play, 
@@ -47,12 +46,9 @@ export default function Home() {
       <header className="fixed top-0 w-full z-50 bg-background-dark/95 backdrop-blur-md border-b border-primary/30 shadow-2xl">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-20">
-            <div className="flex items-center gap-2">
-              <Sparkles className="text-primary w-6 h-6 md:w-8 md:h-8" />
-              <span className="text-lg md:text-xl font-extrabold tracking-tighter uppercase text-white">
-                Meraki <span className="text-primary">Beauty Concept</span>
-              </span>
-            </div>
+            <a href="#" className="flex items-center shrink-0">
+              <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-10 md:h-12 w-auto" priority />
+            </a>
             <nav className="hidden md:flex space-x-8">
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#">
                 Início
@@ -79,7 +75,7 @@ export default function Home() {
               <motion.a 
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="bg-primary text-background-dark px-5 py-2 md:px-6 md:py-2.5 rounded-full font-black text-xs md:text-sm shadow-lg shadow-primary/20" 
+                className="bg-primary text-background-dark px-5 py-2 md:px-6 md:py-2.5 rounded-full font-black text-xs md:text-sm shadow-lg shadow-primary/20 text-center whitespace-nowrap" 
                 href="#agendamento"
               >
                 Agendar Agora
@@ -420,7 +416,7 @@ export default function Home() {
               {[
                 { icon: MapPin, title: "Endereço", content: "Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN, 59606-040", link: null },
                 { icon: Phone, title: "Telefone", content: "+55 (84) 9 8765-8021", link: "tel:55084987658021" },
-                { icon: MessageCircle, title: "E-mail", content: "contato@merakibeautyconcept.com.br", link: "mailto:contato@merakibeautyconcept.com.br" },
+                { icon: MessageCircle, title: "E-mail", content: "merakibeautconcept@gmail.com", link: "mailto:merakibeautconcept@gmail.com" },
                 { icon: Clock, title: "Horário", content: "Domingo a sábado: 07:00 - 21:00", link: null }
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start gap-6 group">
@@ -484,12 +480,7 @@ export default function Home() {
       <footer className="py-16 md:py-24 bg-background-dark border-t border-primary/20">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
-            <div className="flex items-center gap-2">
-              <Sparkles className="text-primary w-8 h-8" />
-              <span className="text-2xl font-black tracking-tighter uppercase text-white">
-                Meraki <span className="text-primary">Beauty Concept</span>
-              </span>
-            </div>
+            <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
             <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
               <a className="hover:text-primary transition-colors" href="#">Termos de Uso</a>
               <a className="hover:text-primary transition-colors" href="#">Privacidade</a>
