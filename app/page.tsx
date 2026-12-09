@@ -31,6 +31,67 @@ const HERO_IMAGES = [
   "/assets/banner2.jpeg"
 ];
 
+type ServiceMediaItem = { image?: string; video?: string };
+
+function ServiceMedia({ media, title }: { media: ServiceMediaItem[]; title: string }) {
+  const [idx, setIdx] = useState(0);
+  const item = media[idx];
+  const prev = () => setIdx((idx - 1 + media.length) % media.length);
+  const next = () => setIdx((idx + 1) % media.length);
+  return (
+    <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
+      {item.video ? (
+        <video
+          key={item.video}
+          className="absolute inset-0 w-full h-full object-cover"
+          src={item.video}
+          autoPlay
+          muted
+          loop
+          playsInline
+        />
+      ) : (
+        <Image
+          alt={title}
+          className="object-cover"
+          src={item.image as string}
+          fill
+          referrerPolicy="no-referrer"
+          unoptimized
+        />
+      )}
+      {media.length > 1 && (
+        <>
+          <button
+            onClick={prev}
+            aria-label="Mídia anterior"
+            className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 text-white text-lg leading-none flex items-center justify-center"
+          >
+            ‹
+          </button>
+          <button
+            onClick={next}
+            aria-label="Próxima mídia"
+            className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 text-white text-lg leading-none flex items-center justify-center"
+          >
+            ›
+          </button>
+          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
+            {media.map((_, i) => (
+              <button
+                key={i}
+                onClick={() => setIdx(i)}
+                aria-label={`Ver mídia ${i + 1}`}
+                className={`w-2 h-2 rounded-full ${i === idx ? "bg-white" : "bg-white/50"}`}
+              />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function Home() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
 
@@ -195,7 +256,7 @@ export default function Home() {
               { image: "/assets/pedicure-essencial.jpg", title: "Pedicure Essencial", tagline: "Uma experiência de cuidado e beleza para seus pés.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 60,00" },
               { image: "/assets/blindagem-em-gel.jpg", title: "Blindagem em Gel", tagline: "Proteção e força para a unha natural, sem alongar.", includes: ["Cutilagem com brocas", "Gel base estrutural Bluwe", "Esmaltação em gel", "Hidratação das cutículas", "Veloterapia"], duration: "60 a 90 minutos", price: "R$ 80,00" },
               { video: "/assets/banho-em-gel.mp4", title: "Banho em Gel", tagline: "Mais brilho, proteção e durabilidade para unhas já compridas.", includes: ["Cutilagem com brocas", "Camada de gel", "Esmaltação", "Hidratação das cutículas", "Veloterapia"], duration: "1 a 2 horas", price: "R$ 100,00" },
-              { image: "/assets/Alongamento em gel.jpeg", title: "Alongamento Natural", desc: "Alongamento sofisticado, leve e de aspecto extremamente natural, moldado sob medida para valorizar a harmonia de suas mãos. 2h a 3h.", price: "R$ 180" },
+              { media: [{ image: "/assets/alongamento-em-gel.jpg" }, { video: "/assets/alongamento-em-gel.mp4" }], title: "Alongamento Natural", tagline: "Unhas longas, resistentes e elegantes, com acabamento natural.", includes: ["Cutilagem com brocas", "Alongamento em gel", "Esmaltação em gel", "Veloterapia"], duration: "3 a 4 horas", price: "R$ 180,00" },
               { image: "/assets/alongamento petit.jpeg", title: "Alongamento Petit", desc: "Uma versão delicada e mais curta, perfeita para quem busca elegância sutil e praticidade no dia a dia.", price: "Consulte" },
               { image: "/assets/serviços - outros.jpeg", title: "Manutenção do Gel", desc: "Cuidado periódico essencial para reajustar a estrutura, repor o gel crescido e renovar a beleza das suas unhas.", price: "R$ 130" },
               { image: "/assets/serviços - outros.jpeg", title: "Remoção do Gel", desc: "Retirada segura e profissional do alongamento, preservando integralmente a saúde e integridade da sua unha natural.", price: "R$ 30" },
@@ -219,7 +280,9 @@ export default function Home() {
                 whileHover={{ y: -10, transition: { duration: 0.2 } }}
                 className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500"
               >
-                {"video" in service && service.video ? (
+                {"media" in service && service.media ? (
+                  <ServiceMedia media={service.media} title={service.title} />
+                ) : "video" in service && service.video ? (
                   <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
                     <video
                       className="absolute inset-0 w-full h-full object-cover"
