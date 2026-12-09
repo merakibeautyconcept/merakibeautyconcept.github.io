@@ -191,7 +191,7 @@ export default function Home() {
           >
             {[
               { image: "/assets/manicure-essencial.jpg", title: "Manicure Essencial", tagline: "Uma experiência de cuidado e beleza para suas mãos.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 40,00" },
-              { image: "/assets/serviços - outros.jpeg", title: "Pedicure Essencial", desc: "Cutilagem com brocas e esmaltação tradicional. 40 a 60 min.", price: "R$ 60" },
+              { image: "/assets/pedicure-essencial.jpg", title: "Pedicure Essencial", tagline: "Uma experiência de cuidado e beleza para seus pés.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 60,00" },
               { image: "/assets/Blindagem flex.jpeg", title: "Blindagem em Gel", desc: "Fortalecimento flexível para proteger suas unhas contra quebras, mantendo o aspecto saudável e natural. Base fina de gel estrutural, com durabilidade de até 30 dias. 1h a 3h.", price: "R$ 80" },
               { image: "/assets/serviços - outros.jpeg", title: "Banho em Gel", desc: "Uma camada protetora de gel sobre a unha natural, garantindo brilho duradouro e alta resistência. 1h a 3h.", price: "R$ 100" },
               { image: "/assets/Alongamento em gel.jpeg", title: "Alongamento Natural", desc: "Alongamento sofisticado, leve e de aspecto extremamente natural, moldado sob medida para valorizar a harmonia de suas mãos. 2h a 3h.", price: "R$ 180" },
