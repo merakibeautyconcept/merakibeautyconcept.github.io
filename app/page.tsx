@@ -334,6 +334,10 @@ export default function Home() {
                         </div>
                       </div>
                     </div>
+                    <a href="#agendamento" className="mt-6 flex items-center justify-center gap-2 bg-primary text-background-dark px-5 py-3 rounded-full font-black text-sm shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+                      <Calendar className="w-4 h-4" />
+                      Agende agora
+                    </a>
                   </>
               </motion.div>
             ))}
