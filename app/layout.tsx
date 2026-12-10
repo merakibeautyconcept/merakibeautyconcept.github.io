@@ -13,6 +13,7 @@ const notoSerif = Noto_Serif_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://merakibeautyconcept.com.br'),
   title: 'Meraki Beauty Concept | Beleza com Intenção',
   description: 'Elevar a autoestima através de um cuidado sofisticado, natural e intencional. Salão de beleza premium em Mossoró, RN.',
   authors: [{ name: 'Meraki Beauty Concept' }],
@@ -23,11 +24,20 @@ export const metadata: Metadata = {
     siteName: 'Meraki Beauty Concept',
     locale: 'pt_BR',
     type: 'website',
+    images: [
+      {
+        url: '/assets/og-image.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Meraki Beauty Concept',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Meraki Beauty Concept | Beleza com Intenção',
     description: 'Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa.',
+    images: ['/assets/og-image.jpg'],
   },
   icons: {
     icon: '/assets/logo.png',
