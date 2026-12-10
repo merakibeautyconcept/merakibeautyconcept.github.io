@@ -10,6 +10,9 @@ const nextConfig: NextConfig = {
   },
   // Allow access to remote image placeholder.
   images: {
+    // Static export (GitHub Pages) has no image optimizer server,
+    // so <Image> must serve the original files directly.
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',
