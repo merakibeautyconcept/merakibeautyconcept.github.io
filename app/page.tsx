@@ -260,15 +260,13 @@ export default function Home() {
               { media: [{ image: "/assets/manutencao-do-gel-1.jpg" }, { image: "/assets/manutencao-do-gel-2.jpg" }], title: "Manutenção do Gel", tagline: "Renove o gel sem reconstruir a unha.", includes: ["Remoção da primeira camada", "Refazimento do gel", "Esmaltação em gel", "Veloterapia"], duration: "2 a 3 horas (a cada 30 dias)", price: "R$ 130,00" },
               { video: "/assets/remocao-do-gel.mp4", title: "Remoção do Gel", tagline: "Volte à unha natural com segurança.", includes: ["Remoção do gel"], duration: "15 a 30 minutos", price: "R$ 30,00" },
               { video: "/assets/cutilagem-com-brocas-final.mp4", title: "Cutilagem com Brocas", tagline: "Cutícula limpa, sem alicate e sem cortes.", includes: ["Cutilagem com brocas", "Sem alicate e sem cortes"], duration: "15 a 30 minutos", price: "R$ 30,00" },
-              { image: "/assets/serviços - outros.jpeg", title: "Spa Quartzo Rosa Moment", desc: "Experiência sensorial e aromática: jelly spa ou escalda-pés Quartzo Rosa, reflexologia, hidratação, cutilagem, esmaltação tradicional e presente exclusivo Quartzo Rosa. 1h a 2h.", price: "R$ 160" },
-              { image: "/assets/serviços - outros.jpeg", title: "Spa Experiência Meraki", desc: "A experiência sensorial completa do Meraki: spa dos pés, relaxamento e cuidado.", price: "R$ 140" },
-              { image: "/assets/serviços - outros.jpeg", title: "Podal Premium", desc: "Cutilagem, esmaltação tradicional, esfoliação, hidratação e óleo nutritivo. 40 a 60 min.", price: "Consulte" },
-              { image: "/assets/serviços - outros.jpeg", title: "Plástica dos Pés", desc: "Remoção de calosidades com lixamento técnico e químico. 40 a 60 min.", price: "Consulte" },
-              { image: "/assets/serviços - outros.jpeg", title: "Remoção de calosidades", desc: "Remoção de calosidades e ressecamento podal.", price: "R$ 60" },
-              { image: "/assets/serviços - outros.jpeg", title: "Escalda Pés", desc: "Relaxamento e cuidado dos pés. 15 a 30 min.", price: "Consulte" },
-              { image: "/assets/serviços - outros.jpeg", title: "Jelly Spa", desc: "Spa dos pés com jelly. 15 a 30 min.", price: "Consulte" },
-              { image: "/assets/serviços - outros.jpeg", title: "Reflexologia", desc: "Reflexologia podal relaxante. 15 a 30 min.", price: "Consulte" },
-              { image: "/assets/serviços - outros.jpeg", title: "Hidratação e Esfoliação", desc: "Hidratação e esfoliação dos pés. 15 a 30 min.", price: "Consulte" }
+              { title: "Quartzo Rosa Moment", tagline: "Uma experiência sensorial e aromática só sua.", includes: ["Espuma higienizadora da linha Premium", "Sensorial com bolinhas", "Jelly Spa ou escalda pés (você escolhe)", "Hidratação profunda antiestresse", "Reflexologia com massageadores", "Aromaterapia", "Cutilagem com brocas", "Esmaltação tradicional", "Finalização com linha Avatin Figo"], duration: "1 a 2 horas", price: "R$ 160,00" },
+              { title: "Podal Premium", tagline: "O cuidado completo para pés renovados e macios.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Esfoliação", "Hidratação", "Óleo nutritivo nas cutículas"], duration: "60 a 90 minutos", price: "R$ 80,00" },
+              { title: "Plástica dos Pés", tagline: "Pés renovados, livres de calos e ressecamento.", includes: ["Lixamento técnico", "Lixamento químico", "Remoção de calos e calosidades"], duration: "60 a 90 minutos", price: "R$ 60,00" },
+              { title: "Escalda Pés", tagline: "Um momento de calma, relaxamento e equilíbrio.", includes: ["Blend de sais, ervas e óleos essenciais", "Imersão em água morna"], duration: "15 a 30 minutos", price: "R$ 40,00" },
+              { title: "Jelly Spa", tagline: "Relaxamento e cuidado para os seus pés.", includes: ["Gel terapêutico", "Óleos essenciais"], duration: "15 a 30 minutos", price: "R$ 40,00" },
+              { title: "Reflexologia", tagline: "Terapia para alívio de dores e bem-estar.", includes: ["Massageadores", "Massagem com as mãos", "Veloterapia com vela Avatin de maracujá"], duration: "15 a 30 minutos", price: "R$ 60,00" },
+              { title: "Esfoliação + Hidratação", tagline: "Pele renovada e nutrida, nos pés e nas mãos.", includes: ["Esfoliação (remove a pele morta)", "Hidratação profunda"], duration: "15 a 30 minutos", price: "R$ 30,00" }
             ].map((service, idx) => (
               <motion.div 
                 key={idx}
@@ -305,8 +303,7 @@ export default function Home() {
                   </div>
                 ) : null}
                 <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
-                {"includes" in service && service.includes ? (
-                  <>
+                <>
                     <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
                       {service.tagline}
                     </p>
@@ -338,14 +335,6 @@ export default function Home() {
                       </div>
                     </div>
                   </>
-                ) : (
-                  <>
-                    <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
-                      {service.desc}
-                    </p>
-                    <p className="text-primary font-black text-lg mt-6">{service.price}</p>
-                  </>
-                )}
               </motion.div>
             ))}
           </motion.div>
