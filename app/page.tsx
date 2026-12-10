@@ -265,7 +265,7 @@ export default function Home() {
               { title: "Plástica dos Pés", tagline: "Pés renovados, livres de calos e ressecamento.", includes: ["Lixamento técnico", "Lixamento químico", "Remoção de calos e calosidades"], duration: "60 a 90 minutos", price: "R$ 60,00" },
               { title: "Escalda Pés", tagline: "Um momento de calma, relaxamento e equilíbrio.", includes: ["Blend de sais, ervas e óleos essenciais", "Imersão em água morna"], duration: "15 a 30 minutos", price: "R$ 40,00" },
               { title: "Jelly Spa", tagline: "Relaxamento e cuidado para os seus pés.", includes: ["Gel terapêutico", "Óleos essenciais"], duration: "15 a 30 minutos", price: "R$ 40,00" },
-              { media: [{ image: "/assets/reflexologia-vela.jpg" }, { video: "/assets/reflexologia-video.mp4" }], title: "Reflexologia", tagline: "Terapia para alívio de dores e bem-estar.", includes: ["Massageadores", "Massagem com as mãos", "Velaterapia com vela de maracujá"], duration: "15 a 30 minutos", price: "R$ 60,00" },
+              { media: [{ video: "/assets/reflexologia-vela-video.mp4" }, { video: "/assets/reflexologia-video.mp4" }, { video: "/assets/reflexologia-massagem-maos.mp4" }], title: "Reflexologia", tagline: "Terapia para alívio de dores e bem-estar.", includes: ["Massageadores", "Massagem com as mãos", "Velaterapia com vela de maracujá"], duration: "15 a 30 minutos", price: "R$ 60,00" },
               { title: "Esfoliação + Hidratação", tagline: "Pele renovada e nutrida, nos pés e nas mãos.", includes: ["Esfoliação (remove a pele morta)", "Hidratação profunda"], duration: "15 a 30 minutos", price: "R$ 30,00" }
             ].map((service, idx) => (
               <motion.div 
