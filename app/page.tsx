@@ -179,7 +179,7 @@ export default function Home() {
             transition={{ delay: 0.2 }}
             className="text-primary font-bold tracking-[0.3em] uppercase mb-4 block text-xs md:text-sm"
           >
-            Beleza com Intenção
+            Unhas em gel e spa sensorial • Boa Vista, Mossoró-RN
           </motion.span>
           <motion.h1 
             initial={{ opacity: 0, y: 30 }}
@@ -206,6 +206,22 @@ export default function Home() {
             <a className="bg-primary text-background-dark px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-primary/90 transition-all shadow-xl shadow-primary/20" href="#agendamento">Ver Disponibilidade</a>
             <a className="border border-white/30 backdrop-blur-sm text-white px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/10 transition-all" href="#servicos">Nossos Serviços</a>
           </motion.div>
+          <motion.a
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.0 }}
+            href="https://maps.google.com/maps?cid=2701793817327594620"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-8 inline-flex items-center gap-2 text-sm md:text-base text-slate-200 hover:text-white transition-colors drop-shadow-md"
+          >
+            <span className="flex text-primary">
+              {[...Array(5)].map((_, i) => (
+                <Star key={i} className="w-4 h-4 fill-current" />
+              ))}
+            </span>
+            <span><strong className="text-white font-bold">5,0</strong> no Google • 27 avaliações</span>
+          </motion.a>
           
           {/* Carousel Indicators */}
           <div className="absolute bottom-10 left-0 right-0 flex justify-center gap-2">

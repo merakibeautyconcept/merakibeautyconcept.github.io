@@ -1,4 +1,4 @@
-import type {Metadata} from 'next';
+import type {Metadata, Viewport} from 'next';
 import { Montserrat, Noto_Serif_Display } from 'next/font/google';
 import './globals.css'; // Global styles
 
@@ -12,15 +12,22 @@ const notoSerif = Noto_Serif_Display({
   variable: '--font-serif',
 });
 
+export const viewport: Viewport = {
+  themeColor: '#141414',
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://merakibeautyconcept.com.br'),
-  title: 'Meraki Beauty Concept | Beleza com Intenção',
-  description: 'Elevar a autoestima através de um cuidado sofisticado, natural e intencional. Salão de beleza premium em Mossoró, RN.',
+  title: 'Unhas em Gel e Spa em Mossoró-RN | Meraki Beauty Concept',
+  description: 'Unhas em gel, blindagem, alongamento natural e spa sensorial na Boa Vista, Mossoró-RN. Cutilagem com brocas, sem alicate e sem dor. Nota 5,0 no Google. Agende sua experiência.',
   authors: [{ name: 'Meraki Beauty Concept' }],
-  keywords: ['salão de beleza', 'Mossoró', 'estética', 'unhas', 'coloração', 'beauty concept', 'Meraki'],
+  keywords: ['unhas em gel Mossoró', 'manicure Mossoró', 'pedicure Mossoró', 'spa Mossoró', 'blindagem em gel', 'alongamento natural', 'cutilagem com brocas', 'Boa Vista Mossoró', 'Meraki Beauty Concept'],
+  alternates: {
+    canonical: '/',
+  },
   openGraph: {
-    title: 'Meraki Beauty Concept | Beleza com Intenção',
-    description: 'Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa. Sofisticação, naturalidade e intencionalidade em Mossoró.',
+    title: 'Meraki Beauty Concept | Unhas em Gel e Spa em Mossoró-RN',
+    description: 'Unhas em gel, blindagem e spa sensorial na Boa Vista, Mossoró-RN. Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa.',
     siteName: 'Meraki Beauty Concept',
     locale: 'pt_BR',
     type: 'website',
@@ -35,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Meraki Beauty Concept | Beleza com Intenção',
-    description: 'Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa.',
+    title: 'Meraki Beauty Concept | Unhas em Gel e Spa em Mossoró-RN',
+    description: 'Unhas em gel, blindagem e spa sensorial na Boa Vista, Mossoró-RN. Nota 5,0 no Google.',
     images: ['/assets/og-image.jpg'],
   },
   icons: {
@@ -61,6 +68,17 @@ const jsonLd = {
   telephone: '+55-84-98765-8021',
   email: 'merakibeautconcept@gmail.com',
   openingHours: 'Su-Sa 07:00-21:00',
+  priceRange: 'R$ 20 - R$ 180',
+  geo: {
+    '@type': 'GeoCoordinates',
+    latitude: -5.19407,
+    longitude: -37.35527,
+  },
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '5.0',
+    reviewCount: '27',
+  },
   url: 'https://merakibeautyconcept.com.br',
   sameAs: [
     'https://www.instagram.com/meraki.beautyconcept',

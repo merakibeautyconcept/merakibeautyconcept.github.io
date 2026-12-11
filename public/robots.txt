@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://merakibeautyconcept.com.br/sitemap.xml
