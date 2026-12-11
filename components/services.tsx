@@ -42,7 +42,7 @@ export const CATEGORIES: { id: ServiceCategory; title: string; description: stri
 
 export const SERVICES: Service[] = [
   // Serviços essenciais
-  { category: 'essenciais', title: 'Esmaltação Tradicional', tagline: 'Troca rápida do esmalte para renovar a cor.', includes: ['Troca do esmalte tradicional (mãos ou pés)'], duration: '15 a 30 minutos', price: 'R$ 20,00' },
+  { category: 'essenciais', media: [{ image: '/assets/esmaltacao-tradicional-1.jpg' }, { image: '/assets/esmaltacao-tradicional-2.jpg' }], title: 'Esmaltação Tradicional', tagline: 'Troca rápida do esmalte para renovar a cor.', includes: ['Troca do esmalte tradicional (mãos ou pés)'], duration: '15 a 30 minutos', price: 'R$ 20,00' },
   { category: 'essenciais', video: '/assets/cutilagem-com-brocas-final.mp4', title: 'Cutilagem com Brocas', tagline: 'Cutícula limpa, sem alicate e sem cortes.', includes: ['Cutilagem com brocas', 'Processo indolor', 'Sem alicate e sem cortes', 'Menor risco de contaminação'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
   { category: 'essenciais', image: '/assets/manicure-essencial.jpg', title: 'Manicure Essencial', tagline: 'Uma experiência de cuidado e beleza para suas mãos.', includes: ['Cutilagem com brocas', 'Esmaltação tradicional', 'Hidratação das cutículas'], duration: '30 minutos a 1 hora', price: 'R$ 40,00' },
   { category: 'essenciais', image: '/assets/pedicure-essencial.jpg', title: 'Pedicure Essencial', tagline: 'Uma experiência de cuidado e beleza para seus pés.', includes: ['Cutilagem com brocas', 'Esmaltação tradicional', 'Hidratação das cutículas'], duration: '30 minutos a 1 hora', price: 'R$ 60,00' },
