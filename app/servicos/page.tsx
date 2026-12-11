@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Serviços | Meraki Beauty Concept — Mossoró-RN',
     description:
-      'Serviços essenciais, serviços em gel e experiências de spa no Boa Vista, Mossoró-RN. Blindagem em Gel, Quartzo Rosa Moment e muito mais, com hora marcada.',
+      'Serviços Essenciais, serviços em gel e experiências de spa no Boa Vista, Mossoró-RN. Blindagem em Gel, Quartzo Rosa Moment e muito mais, com hora marcada.',
     url: '/servicos',
   },
 };

@@ -4,14 +4,14 @@ import LegalPage, { type LegalSection } from '@/components/LegalPage';
 
 const SECTIONS: LegalSection[] = [
   {
-    title: 'Quem somos',
+    title: 'Quem Somos',
     paragraphs: [
       'A Meraki Beauty Concept é um estúdio de unhas em gel e spa sensorial localizado na Rua Amâncio Leite, 59A, Boa Vista, Mossoró-RN. Esta página explica, de forma simples, quais dados pessoais coletamos, para que usamos e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD).',
       'Para qualquer assunto sobre privacidade, fale com a gente pelo e-mail merakibeautconcept@gmail.com ou pelo WhatsApp (84) 98765-8021.',
     ],
   },
   {
-    title: 'Quais dados coletamos',
+    title: 'Quais Dados Coletamos',
     paragraphs: [
       'Agendamento online: ao reservar um horário pelo nosso site, coletamos seu nome, e-mail e/ou telefone, além do serviço, data e horário escolhidos. Esse agendamento é processado pela plataforma Cal.com.',
       'WhatsApp e redes sociais: quando você chama a gente no WhatsApp ou no Instagram, recebemos seu nome, número de telefone e o conteúdo das mensagens que você envia.',
@@ -20,14 +20,14 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Para que usamos seus dados',
+    title: 'Para Que Usamos Seus Dados',
     paragraphs: [
       'Usamos seus dados para confirmar, remarcar e lembrar você do seu horário; prestar o serviço contratado; responder suas mensagens; enviar informações sobre agenda e serviços quando você pedir; e melhorar o site e o atendimento.',
       'Não vendemos seus dados pessoais para ninguém.',
     ],
   },
   {
-    title: 'Com quem compartilhamos',
+    title: 'Com Quem Compartilhamos',
     paragraphs: [
       'Compartilhamos dados apenas com os serviços necessários para o atendimento funcionar: Cal.com (agendamento), Google (Analytics e Maps) e Meta (WhatsApp, Instagram e Facebook). Cada um trata os dados conforme a própria política de privacidade.',
     ],
@@ -39,13 +39,13 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Por quanto tempo guardamos',
+    title: 'Por Quanto Tempo Guardamos',
     paragraphs: [
       'Guardamos seus dados enquanto durar o relacionamento com você (por exemplo, seu histórico de agendamentos) ou pelo prazo exigido por lei. Depois disso, eles são apagados ou anonimizados.',
     ],
   },
   {
-    title: 'Seus direitos',
+    title: 'Seus Direitos',
     paragraphs: [
       'Pela LGPD, você pode pedir a qualquer momento: confirmação de que tratamos seus dados, acesso a eles, correção de dados incompletos ou desatualizados, exclusão dos dados que não precisamos guardar por lei, e informações sobre com quem compartilhamos.',
       'Para exercer qualquer direito, envie um e-mail para merakibeautconcept@gmail.com ou chame no WhatsApp (84) 98765-8021. Respondemos o mais rápido possível.',
@@ -58,7 +58,7 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Mudanças nesta política',
+    title: 'Mudanças Nesta Política',
     paragraphs: [
       'Se mudarmos as ferramentas do site ou a forma de tratar dados, atualizaremos esta página e a data abaixo. Recomendamos revisitar de tempos em tempos.',
     ],

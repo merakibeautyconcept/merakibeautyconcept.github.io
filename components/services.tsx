@@ -25,34 +25,34 @@ export type Service = {
 export const CATEGORIES: { id: ServiceCategory; title: string; description: string }[] = [
   {
     id: 'essenciais',
-    title: 'Serviços essenciais',
+    title: 'Serviços Essenciais',
     description: 'O cuidado clássico, com cutilagem com brocas: sem alicate, sem cortes e sem dor.',
   },
   {
     id: 'gel',
-    title: 'Serviços em gel',
+    title: 'Serviços em Gel',
     description: 'Produtos Bluwe de alto padrão, com naturalidade, resistência e durabilidade de até 30 dias.',
   },
   {
     id: 'spa',
-    title: 'Experiências de spa',
+    title: 'Experiências de Spa',
     description: 'Rituais de relaxamento e cuidado para os pés, com aromaterapia e sensorial. Um momento só seu.',
   },
 ];
 
 export const SERVICES: Service[] = [
-  // Serviços essenciais
+  // Serviços Essenciais
   { category: 'essenciais', media: [{ image: '/assets/esmaltacao-tradicional-1.jpg' }, { image: '/assets/esmaltacao-tradicional-2.jpg' }], title: 'Esmaltação Tradicional', tagline: 'Troca rápida do esmalte para renovar a cor.', includes: ['Troca do esmalte tradicional (mãos ou pés)'], duration: '15 a 30 minutos', price: 'R$ 20,00' },
   { category: 'essenciais', video: '/assets/cutilagem-com-brocas-final.mp4', title: 'Cutilagem com Brocas', tagline: 'Cutícula limpa, sem alicate e sem cortes.', includes: ['Cutilagem com brocas', 'Processo indolor', 'Sem alicate e sem cortes', 'Menor risco de contaminação'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
   { category: 'essenciais', image: '/assets/manicure-essencial.jpg', title: 'Manicure Essencial', tagline: 'Uma experiência de cuidado e beleza para suas mãos.', includes: ['Cutilagem com brocas', 'Esmaltação tradicional', 'Hidratação das cutículas'], duration: '30 minutos a 1 hora', price: 'R$ 40,00' },
   { category: 'essenciais', image: '/assets/pedicure-essencial.jpg', title: 'Pedicure Essencial', tagline: 'Uma experiência de cuidado e beleza para seus pés.', includes: ['Cutilagem com brocas', 'Esmaltação tradicional', 'Hidratação das cutículas'], duration: '30 minutos a 1 hora', price: 'R$ 60,00' },
-  // Serviços em gel
+  // Serviços em Gel
   { category: 'gel', badge: 'Mais procurado', image: '/assets/blindagem-em-gel.jpg', title: 'Blindagem em Gel', tagline: 'Proteção e força para a unha natural, sem alongar.', includes: ['Cutilagem com brocas', 'Gel base estrutural Bluwe', 'Esmaltação em gel', 'Hidratação das cutículas', 'Velaterapia'], duration: '60 a 90 minutos', price: 'R$ 80,00' },
   { category: 'gel', video: '/assets/banho-em-gel.mp4', title: 'Banho em Gel', tagline: 'Mais brilho, proteção e durabilidade para unhas já compridas.', includes: ['Cutilagem com brocas', 'Gel construtor', 'Esmaltação em gel', 'Hidratação das cutículas', 'Velaterapia'], duration: '1 a 2 horas', price: 'R$ 100,00' },
   { category: 'gel', media: [{ image: '/assets/alongamento-em-gel-1.jpg' }, { image: '/assets/alongamento-em-gel-2.jpg' }, { image: '/assets/alongamento-em-gel-3.jpg' }], title: 'Alongamento Natural', tagline: 'Unhas maiores, com acabamento natural e elegante, indolor e sem lixamento excessivo.', includes: ['Cutilagem com brocas', 'Alongamento em gel', 'Esmaltação em gel', 'Hidratação das cutículas', 'Velaterapia'], duration: '3 a 4 horas', price: 'R$ 180,00' },
   { category: 'gel', media: [{ image: '/assets/manutencao-do-gel-1.jpg' }, { image: '/assets/manutencao-do-gel-2.jpg' }], title: 'Manutenção do Gel', tagline: 'Remoção do gel sem lixamento excessivo.', includes: ['Reconstrução do gel', 'Esmaltação em gel', 'Hidratação das cutículas', 'Velaterapia'], duration: '2 a 3 horas (a cada 30 dias)', price: 'R$ 130,00' },
   { category: 'gel', video: '/assets/remocao-do-gel.mp4', title: 'Remoção do Gel', tagline: 'Volte à unha natural com segurança.', includes: ['Remoção do gel'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
-  // Experiências de spa
+  // Experiências de Spa
   { category: 'spa', badge: 'Para presentear', media: [{ image: '/assets/quartzo-rosa-moment-1.jpg' }, { image: '/assets/quartzo-rosa-moment-2.jpg' }, { video: '/assets/quartzo-rosa-moment-video.mp4' }], title: 'Quartzo Rosa Moment', tagline: 'Uma experiência sensorial e aromática só sua.', includes: ['Espuma higienizadora da linha Premium', 'Sensorial com bolinhas', 'Jelly Spa ou escalda pés (você escolhe)', 'Hidratação profunda antiestresse', 'Reflexologia com massageadores', 'Aromaterapia', 'Cutilagem com brocas', 'Esmaltação tradicional', 'Finalização com linha Avatin Figo'], duration: '1 a 2 horas', price: 'R$ 160,00' },
   { category: 'spa', media: [{ video: '/assets/podal-premium-video.mp4' }, { image: '/assets/podal-premium-antes.jpg' }, { image: '/assets/podal-premium-depois.jpg' }], title: 'Podal Premium', tagline: 'O cuidado completo para pés renovados e macios.', includes: ['Cutilagem com brocas', 'Esmaltação tradicional', 'Esfoliação', 'Hidratação', 'Óleo nutritivo nas cutículas'], duration: '60 a 90 minutos', price: 'R$ 80,00' },
   { category: 'spa', media: [{ image: '/assets/plastica-dos-pes-broca.jpg' }, { image: '/assets/plastica-dos-pes-antes.jpg' }, { image: '/assets/plastica-dos-pes-depois.jpg' }], title: 'Plástica dos Pés', tagline: 'Pés renovados, livres de calos e ressecamento.', includes: ['Lixamento técnico', 'Lixamento químico', 'Remoção de calos e calosidades'], duration: '60 a 90 minutos', price: 'R$ 60,00' },

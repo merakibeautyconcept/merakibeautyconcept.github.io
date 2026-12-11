@@ -69,7 +69,7 @@ export function SiteFooter() {
         </div>
         <div className="text-center pt-12 border-t border-white/5 text-white/40 text-sm">
           <p>© 2026 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
-          <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
+          <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com Alma.</p>
         </div>
       </div>
     </footer>

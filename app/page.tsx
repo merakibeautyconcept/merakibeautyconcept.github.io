@@ -127,7 +127,7 @@ export default function Home() {
             transition={{ delay: 0.4 }}
             className="text-4xl md:text-5xl lg:text-7xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
           >
-            Meraki Beauty Concept:<br/><span className="text-primary italic">Fazer tudo com alma e amor</span>
+            Meraki Beauty Concept:<br/><span className="text-primary italic">Fazer Tudo com Alma e Amor</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
@@ -187,7 +187,7 @@ export default function Home() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Serviços em destaque</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Serviços em Destaque</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           </motion.div>
           
@@ -212,7 +212,7 @@ export default function Home() {
           </motion.div>
           <div className="text-center mt-14">
             <a href="/servicos" className="inline-flex items-center justify-center gap-2 bg-primary text-background-dark px-8 py-3 md:px-10 md:py-4 rounded-full font-black text-base md:text-lg shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
-              Ver todos os serviços
+              Ver Todos os Serviços
             </a>
           </div>
         </div>
@@ -306,7 +306,7 @@ export default function Home() {
               playsInline
             />
             <div className="absolute bottom-0 left-0 right-0 p-10 md:p-14 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10 pointer-events-none">
-              <h4 className="text-white text-2xl md:text-4xl font-black mb-2 font-display">Conheça nosso espaço</h4>
+              <h4 className="text-white text-2xl md:text-4xl font-black mb-2 font-display">Conheça Nosso Espaço</h4>
               <p className="text-white/70 text-base md:text-lg">Uma experiência sensorial completa em Mossoró.</p>
             </div>
           </motion.div>
@@ -323,7 +323,7 @@ export default function Home() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Depoimentos</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">O que dizem nossas clientes</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">O Que Dizem Nossas Clientes</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
             <a
               href="https://maps.google.com/maps?cid=2701793817327594620"
@@ -337,7 +337,7 @@ export default function Home() {
                 ))}
               </span>
               <span><strong className="text-white font-bold">5,0</strong> no Google • 27 avaliações</span>
-              <span className="underline underline-offset-4">Ver todas</span>
+              <span className="underline underline-offset-4">Ver Todas</span>
             </a>
           </motion.div>
           
@@ -392,7 +392,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Disponibilidade</h2>
-            <h3 className="text-4xl md:text-6xl font-black mb-12 text-slate-900 dark:text-white font-display">Reserve sua experiência</h3>
+            <h3 className="text-4xl md:text-6xl font-black mb-12 text-slate-900 dark:text-white font-display">Reserve Sua Experiência</h3>
             <div className="bg-white dark:bg-white/5 p-4 md:p-8 rounded-[3rem] shadow-2xl border border-primary/20">
               <CalEmbed />
             </div>
@@ -498,7 +498,7 @@ export default function Home() {
           </div>
           <div className="text-center pt-12 border-t border-white/5 text-white/40 text-sm">
             <p>© 2026 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
-            <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
+            <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com Alma.</p>
           </div>
         </div>
       </footer>

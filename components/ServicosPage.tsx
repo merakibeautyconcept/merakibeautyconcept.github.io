@@ -75,7 +75,7 @@ export default function ServicosPage() {
       {/* CTA */}
       <section className="py-16 md:py-24 px-4 bg-background-dark">
         <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-black mb-4 text-white font-display">Reserve sua experiência</h2>
+          <h2 className="text-3xl md:text-4xl font-black mb-4 text-white font-display">Reserve Sua Experiência</h2>
           <p className="text-white/70 text-base md:text-lg mb-10">
             Atendimento com hora marcada, domingo a sábado, das 07h às 21h. Rua Amâncio Leite, 59A, Boa Vista, Mossoró-RN.
           </p>

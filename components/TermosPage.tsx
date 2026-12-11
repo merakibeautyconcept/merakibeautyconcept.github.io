@@ -11,7 +11,7 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Sinal de reserva',
+    title: 'Sinal de Reserva',
     paragraphs: [
       'Para garantir sua reserva, pedimos um sinal de R$ 40,00 via Pix (chave: merakibeautconcept@gmail.com). O valor é abatido do preço final do serviço.',
       'Envie o comprovante pelo WhatsApp: sem o comprovante, o horário não fica reservado e pode ser ocupado por outra cliente.',
@@ -24,7 +24,7 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Cancelamento e falta',
+    title: 'Cancelamento e Falta',
     paragraphs: [
       'Em caso de cancelamento ou falta sem remarcação dentro do prazo, o sinal de reserva não é reembolsado, pois o horário ficou bloqueado exclusivamente para você.',
     ],
@@ -42,7 +42,7 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    title: 'Serviços e preços',
+    title: 'Serviços e Preços',
     paragraphs: [
       'Os serviços, durações estimadas e preços vigentes estão na página de Serviços deste site. Os preços podem ser atualizados; vale o valor informado no momento da confirmação do agendamento.',
       'As durações são estimativas e podem variar conforme a avaliação das suas unhas e pés no atendimento.',
