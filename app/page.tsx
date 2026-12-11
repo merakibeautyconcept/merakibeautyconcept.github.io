@@ -25,6 +25,7 @@ import GoogleMap from '@/components/GoogleMap';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import { HIGHLIGHT_TITLES, SERVICES, ServiceCard } from '@/components/services';
 import FaqSection from '@/components/FaqSection';
+import TriagemSection from '@/components/TriagemSection';
 
 const HERO_IMAGES = [
   "/assets/banner.jpg",
@@ -379,6 +380,8 @@ export default function Home() {
       </section>
 
       <FaqSection />
+
+      <TriagemSection />
 
       {/* Booking Section */}
       <section className="py-20 md:py-32 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="agendamento">
