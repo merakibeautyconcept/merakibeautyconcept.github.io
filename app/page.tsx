@@ -30,7 +30,9 @@ import TriagemSection from '@/components/TriagemSection';
 const HERO_IMAGES = [
   "/assets/banner.jpg",
   "/assets/blindagem-em-gel.jpg",
-  "/assets/quartzo-rosa-moment-1.jpg"
+  "/assets/quartzo-rosa-moment-1.jpg",
+  "/assets/experiencia-drink.jpg",
+  "/assets/experiencia-atendimento.jpg"
 ];
 
 export default function Home() {
