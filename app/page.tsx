@@ -29,7 +29,8 @@ import TriagemSection from '@/components/TriagemSection';
 
 const HERO_IMAGES = [
   "/assets/banner.jpg",
-  "/assets/banner2.jpeg"
+  "/assets/blindagem-em-gel.jpg",
+  "/assets/quartzo-rosa-moment-1.jpg"
 ];
 
 export default function Home() {
@@ -301,7 +302,7 @@ export default function Home() {
             <video
               className="absolute inset-0 w-full h-full object-cover z-0"
               src="/assets/espaco meraki.mp4"
-              poster="/assets/banner2.jpeg"
+              poster="/assets/blindagem-em-gel.jpg"
               controls
               playsInline
             />
