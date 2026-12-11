@@ -112,7 +112,7 @@ export default function Home() {
             </motion.div>
           </AnimatePresence>
         </div>
-        <div className="relative z-20 text-center px-4 max-w-4xl mt-20">
+        <div className="relative z-20 text-center px-4 max-w-4xl mt-20 md:mt-0">
           <motion.span 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -125,9 +125,9 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="text-4xl md:text-5xl lg:text-7xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
+            className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
           >
-            Meraki Beauty Concept:<br/><span className="text-primary italic">Fazer Tudo com Alma e Amor</span>
+            Meraki Beauty Concept:<br/><span className="text-primary italic md:drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">Fazer Tudo com Alma e Amor</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
@@ -178,7 +178,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 md:py-32 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="servicos">
+      <section className="py-20 md:py-24 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="servicos">
         <div className="max-w-7xl mx-auto">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -219,7 +219,7 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section className="py-20 md:py-32 bg-background-dark overflow-hidden" id="sobre">
+      <section className="py-20 md:py-24 bg-background-dark overflow-hidden" id="sobre">
         <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 md:gap-24 items-center">
           <motion.div 
             initial={{ opacity: 0, x: -100 }}
@@ -289,7 +289,7 @@ export default function Home() {
       </section>
 
       {/* Video Section */}
-      <section className="py-20 md:py-32 bg-background-light dark:bg-background-dark px-4 overflow-hidden">
+      <section className="py-20 md:py-24 bg-background-light dark:bg-background-dark px-4 overflow-hidden">
         <div className="max-w-6xl mx-auto">
           <motion.div 
             initial={{ opacity: 0, scale: 0.8, rotate: -2 }}
@@ -314,7 +314,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="py-20 md:py-32 bg-background-dark px-4 overflow-hidden">
+      <section className="py-20 md:py-24 bg-background-dark px-4 overflow-hidden">
         <div className="max-w-7xl mx-auto">
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
@@ -384,7 +384,7 @@ export default function Home() {
       <TriagemSection />
 
       {/* Booking Section */}
-      <section className="py-20 md:py-32 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="agendamento">
+      <section className="py-20 md:py-24 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="agendamento">
         <div className="max-w-5xl mx-auto text-center">
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
@@ -401,7 +401,7 @@ export default function Home() {
       </section>
 
       {/* Location & Contact */}
-      <section className="py-20 md:py-32 bg-background-dark px-4 overflow-hidden" id="localizacao">
+      <section className="py-20 md:py-24 bg-background-dark px-4 overflow-hidden" id="localizacao">
         <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 md:gap-24 items-center">
           <motion.div
             initial={{ opacity: 0, x: -50 }}

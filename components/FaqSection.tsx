@@ -54,7 +54,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section className="py-20 md:py-32 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="faq">
+    <section className="py-20 md:py-24 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id="faq">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}

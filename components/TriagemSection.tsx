@@ -85,7 +85,7 @@ export default function TriagemSection() {
   const waLink = `https://wa.me/5584987658021?text=${encodeURIComponent(mensagem)}`;
 
   return (
-    <section className="py-20 md:py-32 px-4 bg-background-dark overflow-hidden" id="triagem">
+    <section className="py-20 md:py-24 px-4 bg-background-dark overflow-hidden" id="triagem">
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
