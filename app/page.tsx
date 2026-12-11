@@ -473,6 +473,10 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
             <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
+            <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
+              <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
+              <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
+            </div>
             <div className="flex gap-6 text-white/60">
               <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                 <Instagram className="w-6 h-6" />
