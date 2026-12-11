@@ -173,7 +173,7 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
         <ul className="space-y-2">
           {service.includes.map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-slate-600 dark:text-slate-400 text-sm md:text-base">
-              <span className="text-primary">•</span>
+              <span className="text-gold">•</span>
               {item}
             </li>
           ))}
@@ -191,7 +191,7 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
           <Wallet className="w-5 h-5 text-slate-400 shrink-0" />
           <div>
             <p className="font-bold text-slate-900 dark:text-white">Investimento</p>
-            <p className="text-primary font-black text-lg">{service.price}</p>
+            <p className="text-gold font-black text-lg">{service.price}</p>
           </div>
         </div>
       </div>

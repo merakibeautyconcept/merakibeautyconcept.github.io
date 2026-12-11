@@ -2,11 +2,12 @@
 @import "tw-animate-css";
 
 @theme {
-  --color-primary: #A09E8A;
-  --color-accent: #6F7A65;
+  --color-primary: #6E1423;
+  --color-accent: #C6A15B;
+  --color-gold: #9A742F;
   --color-background-light: #F5F2EE;
   --color-background-dark: #141414;
-  --color-nude: #E9DBD4;
+  --color-nude: #EFE7DD;
   --color-charcoal: #3B3833;
   --font-display: var(--font-serif), serif;
   --font-sans: var(--font-montserrat), sans-serif;

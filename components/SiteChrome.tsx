@@ -22,7 +22,7 @@ export function SiteHeader() {
           </a>
           <nav className="hidden md:flex space-x-8">
             {NAV.map((item) => (
-              <a key={item.label} className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href={item.href}>
+              <a key={item.label} className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href={item.href}>
                 {item.label}
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
@@ -51,25 +51,25 @@ export function SiteFooter() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
           <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
           <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
-            <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
-            <a className="hover:text-primary transition-colors" href="/termos">Termos de Uso</a>
-            <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
+            <a className="hover:text-gold transition-colors" href="/servicos">Serviços</a>
+            <a className="hover:text-gold transition-colors" href="/termos">Termos de Uso</a>
+            <a className="hover:text-gold transition-colors" href="/privacidade">Privacidade</a>
           </div>
           <div className="flex gap-6 text-white/60">
-            <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+            <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
               <Instagram className="w-6 h-6" />
             </a>
-            <a href="https://www.facebook.com/merakibeautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+            <a href="https://www.facebook.com/merakibeautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
               <Facebook className="w-6 h-6" />
             </a>
-            <a href="https://wa.me/5584987658021" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+            <a href="https://wa.me/5584987658021" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
               <MessageCircle className="w-6 h-6" />
             </a>
           </div>
         </div>
         <div className="text-center pt-12 border-t border-white/5 text-white/40 text-sm">
           <p>© 2026 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
-          <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
+          <p className="mt-4 text-gold font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
         </div>
       </div>
     </footer>

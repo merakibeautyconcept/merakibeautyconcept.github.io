@@ -19,7 +19,7 @@ export default function ServicosPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <h1 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h1>
+            <h1 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h1>
             <p className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white">Nossos Serviços</p>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full mb-6"></div>
             <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg max-w-2xl mx-auto">
