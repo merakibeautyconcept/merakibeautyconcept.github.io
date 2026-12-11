@@ -25,13 +25,24 @@ export default function ServicosPage() {
             <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg max-w-2xl mx-auto">
               Unhas em gel, manicure, pedicure e spa sensorial no Boa Vista, Mossoró-RN. Escolha o seu momento e agende online ou pelo WhatsApp.
             </p>
+            <div className="mt-8 flex flex-wrap justify-center gap-3">
+              {CATEGORIES.map((category) => (
+                <a
+                  key={category.id}
+                  href={`#${category.id}`}
+                  className="border-2 border-primary text-slate-900 dark:text-white px-5 py-2.5 rounded-full font-bold text-sm md:text-base hover:bg-primary hover:text-background-dark transition-all"
+                >
+                  {category.title}
+                </a>
+              ))}
+            </div>
           </motion.div>
         </div>
       </section>
 
       {/* Categories */}
       {CATEGORIES.map((category) => (
-        <section key={category.id} className="py-14 md:py-20 px-4 bg-background-light dark:bg-background-dark overflow-hidden" id={category.id}>
+        <section key={category.id} className="py-14 md:py-20 px-4 bg-background-light dark:bg-background-dark overflow-hidden scroll-mt-24" id={category.id}>
           <div className="max-w-7xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
