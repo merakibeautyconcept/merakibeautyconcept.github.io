@@ -59,7 +59,7 @@ export const SERVICES: Service[] = [
   { category: 'spa', image: '/assets/escalda-pes.jpg', title: 'Escalda Pés', tagline: 'Um momento de calma, relaxamento e equilíbrio.', includes: ['Blend de sais, ervas e óleos essenciais', 'Imersão em água morna'], duration: '15 a 30 minutos', price: 'R$ 40,00' },
   { category: 'spa', media: [{ image: '/assets/jelly-spa-1.jpg' }, { image: '/assets/jelly-spa-2.jpg' }, { image: '/assets/jelly-spa-3.jpg' }], title: 'Jelly Spa', tagline: 'Relaxamento e cuidado para os seus pés.', includes: ['Gel terapêutico', 'Óleos essenciais'], duration: '15 a 30 minutos', price: 'R$ 40,00' },
   { category: 'spa', media: [{ video: '/assets/reflexologia-vela-video.mp4' }, { video: '/assets/reflexologia-video.mp4' }, { video: '/assets/reflexologia-massagem-maos.mp4' }], title: 'Reflexologia', tagline: 'Terapia para alívio de dores e bem-estar.', includes: ['Massageadores', 'Massagem com as mãos', 'Velaterapia com vela de maracujá'], duration: '15 a 30 minutos', price: 'R$ 60,00' },
-  { category: 'spa', title: 'Esfoliação + Hidratação', tagline: 'Pele renovada e nutrida, nos pés e nas mãos.', includes: ['Esfoliação (remove a pele morta)', 'Hidratação profunda'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
+  { category: 'spa', video: '/assets/esfoliacao-hidratacao-video.mp4', title: 'Esfoliação + Hidratação', tagline: 'Pele renovada e nutrida, nos pés e nas mãos.', includes: ['Esfoliação (remove a pele morta)', 'Hidratação profunda'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
 ];
 
 export const HIGHLIGHT_TITLES = ['Blindagem em Gel', 'Quartzo Rosa Moment'];
