@@ -27,3 +27,8 @@ body {
   background-color: var(--background);
   color: var(--foreground);
 }
+
+/* Tipografia do painel de identidade: títulos em Noto Serif Display ExtraCondensed */
+.font-display {
+  font-variation-settings: 'wdth' 62.5;
+}

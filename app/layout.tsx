@@ -11,6 +11,7 @@ const montserrat = Montserrat({
 const notoSerif = Noto_Serif_Display({
   subsets: ['latin'],
   variable: '--font-serif',
+  axes: ['wdth'],
 });
 
 export const viewport: Viewport = {

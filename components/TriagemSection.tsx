@@ -94,7 +94,7 @@ export default function TriagemSection() {
           className="text-center mb-12"
         >
           <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Atendimento personalizado</h2>
-          <h3 className="text-4xl md:text-5xl font-black mb-4 text-white">Conte pra gente o que você procura</h3>
+          <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">Conte pra gente o que você procura</h3>
           <p className="text-slate-300 max-w-2xl mx-auto">
             Responda em menos de 1 minuto e chegue no nosso WhatsApp já com tudo organizado.
             Assim a gente te indica o serviço ideal e os melhores horários, sem enrolação.

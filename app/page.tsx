@@ -187,7 +187,7 @@ export default function Home() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white">Serviços em destaque</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Serviços em destaque</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           </motion.div>
           
@@ -306,7 +306,7 @@ export default function Home() {
               playsInline
             />
             <div className="absolute bottom-0 left-0 right-0 p-10 md:p-14 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10 pointer-events-none">
-              <h4 className="text-white text-2xl md:text-4xl font-black mb-2">Conheça nosso espaço</h4>
+              <h4 className="text-white text-2xl md:text-4xl font-black mb-2 font-display">Conheça nosso espaço</h4>
               <p className="text-white/70 text-base md:text-lg">Uma experiência sensorial completa em Mossoró.</p>
             </div>
           </motion.div>
@@ -323,7 +323,7 @@ export default function Home() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Depoimentos</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-4 text-white">O que dizem nossas clientes</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">O que dizem nossas clientes</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
             <a
               href="https://maps.google.com/maps?cid=2701793817327594620"
@@ -392,7 +392,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Disponibilidade</h2>
-            <h3 className="text-4xl md:text-6xl font-black mb-12 text-slate-900 dark:text-white">Reserve sua experiência</h3>
+            <h3 className="text-4xl md:text-6xl font-black mb-12 text-slate-900 dark:text-white font-display">Reserve sua experiência</h3>
             <div className="bg-white dark:bg-white/5 p-4 md:p-8 rounded-[3rem] shadow-2xl border border-primary/20">
               <CalEmbed />
             </div>
@@ -409,7 +409,7 @@ export default function Home() {
             viewport={{ once: true }}
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Contato</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-12 text-white">Onde Estamos</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-12 text-white font-display">Onde Estamos</h3>
             <div className="space-y-10">
               {[
                 { icon: MapPin, title: "Endereço", content: "Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN, 59606-040", link: null },

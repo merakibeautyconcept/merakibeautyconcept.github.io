@@ -46,7 +46,7 @@ export default function LegalPage({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
               >
-                <h2 className="text-2xl md:text-3xl font-black mb-4 text-slate-900 dark:text-white">{section.title}</h2>
+                <h2 className="text-2xl md:text-3xl font-black mb-4 text-slate-900 dark:text-white font-display">{section.title}</h2>
                 {section.paragraphs.map((paragraph, i) => (
                   <p key={i} className="text-slate-600 dark:text-slate-400 text-base md:text-lg leading-relaxed mb-4">
                     {paragraph}

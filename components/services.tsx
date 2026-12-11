@@ -164,7 +164,7 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
           {service.badge}
         </span>
       )}
-      <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
+      <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white font-display">{service.title}</h4>
       <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
         {service.tagline}
       </p>
