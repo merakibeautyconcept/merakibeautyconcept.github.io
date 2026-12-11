@@ -124,7 +124,7 @@ function ServiceMedia({ media, title }: { media: ServiceMediaItem[]; title: stri
 }
 
 export function ServiceCard({ service, bookingHref = '#agendamento' }: { service: Service; bookingHref?: string }) {
-  const whatsappUrl = `https://wa.me/5584987658021?text=${encodeURIComponent(`Olá! Quero agendar ${service.title} 💗`)}`;
+  const whatsappUrl = `https://wa.me/5584987658021?text=${encodeURIComponent(`Olá! Quero agendar ${service.title} 🤎✨`)}`;
   return (
     <motion.div
       variants={{

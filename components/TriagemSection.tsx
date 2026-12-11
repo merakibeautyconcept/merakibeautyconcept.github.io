@@ -72,7 +72,7 @@ export default function TriagemSection() {
   const pronto = servico && unha && ocasiao;
 
   const mensagem = [
-    `Olá! Sou ${nome.trim() || 'cliente'} e vim pelo site da Meraki 💗`,
+    `Olá! Sou ${nome.trim() || 'cliente'} e vim pelo site da Meraki 🤎✨`,
     `• Serviço que quero: ${servico}`,
     `• Minha unha hoje: ${unha}`,
     `• Ocasião: ${ocasiao}`,

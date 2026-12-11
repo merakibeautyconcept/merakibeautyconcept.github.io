@@ -5,7 +5,7 @@ import { motion } from 'motion/react';
 
 export default function WhatsAppButton() {
   const phoneNumber = '5584987658021';
-  const message = 'Olá! Gostaria de saber mais sobre os serviços da Meraki Beauty Concept.';
+  const message = 'Olá! Gostaria de saber mais sobre os serviços da Meraki Beauty Concept 🤎✨';
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
   return (

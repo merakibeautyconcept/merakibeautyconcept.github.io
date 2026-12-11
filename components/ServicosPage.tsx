@@ -85,7 +85,7 @@ export default function ServicosPage() {
             </a>
             <a
               className="border border-white/30 backdrop-blur-sm text-white px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/10 transition-all inline-flex items-center justify-center gap-2"
-              href="https://wa.me/5584987658021?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Meraki%20Beauty%20Concept%20%F0%9F%92%97"
+              href="https://wa.me/5584987658021?text=Ol%C3%A1!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Meraki%20Beauty%20Concept%20%F0%9F%A4%8E%E2%9C%A8"
               target="_blank"
               rel="noopener noreferrer"
             >

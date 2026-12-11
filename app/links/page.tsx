@@ -12,7 +12,7 @@ const LINKS = [
     icon: MessageCircle,
     title: "WhatsApp",
     desc: "Fale com nosso atendimento no WhatsApp",
-    href: "https://wa.me/5584987658021?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Meraki%20Beauty%20Concept.",
+    href: "https://wa.me/5584987658021?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20da%20Meraki%20Beauty%20Concept%20%F0%9F%A4%8E%E2%9C%A8",
   },
   {
     icon: Instagram,
