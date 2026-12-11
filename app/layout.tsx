@@ -1,6 +1,7 @@
 import type {Metadata, Viewport} from 'next';
 import { Montserrat, Noto_Serif_Display } from 'next/font/google';
 import './globals.css'; // Global styles
+import AnalyticsEvents from '@/components/AnalyticsEvents';
 
 const montserrat = Montserrat({
   subsets: ['latin'],
@@ -95,9 +96,22 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* Google Analytics 4 */}
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNGH4QTN9" />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-RWNGH4QTN9');
+            `,
+          }}
+        />
       </head>
       <body className={`${montserrat.variable} ${notoSerif.variable} font-sans antialiased bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300`} suppressHydrationWarning>
         {children}
+        <AnalyticsEvents />
       </body>
     </html>
   );
