@@ -52,23 +52,23 @@ export default function Home() {
               <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-10 md:h-12 w-auto" priority />
             </a>
             <nav className="hidden md:flex space-x-8">
-              <a className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href="#">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#">
                 Início
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href="/servicos">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/servicos">
                 Serviços
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href="#sobre">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#sobre">
                 Sobre
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href="#agendamento">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#agendamento">
                 Agendamento
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-gold transition-colors relative group" href="#localizacao">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#localizacao">
                 Localização
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
@@ -117,7 +117,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="text-gold font-bold tracking-[0.3em] uppercase mb-4 block text-xs md:text-sm"
+            className="text-primary font-bold tracking-[0.3em] uppercase mb-4 block text-xs md:text-sm"
           >
             Unhas em gel e spa sensorial • Boa Vista, Mossoró-RN
           </motion.span>
@@ -127,7 +127,7 @@ export default function Home() {
             transition={{ delay: 0.4 }}
             className="text-4xl md:text-5xl lg:text-7xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
           >
-            Meraki Beauty Concept:<br/><span className="text-gold italic">Fazer tudo com alma e amor</span>
+            Meraki Beauty Concept:<br/><span className="text-primary italic">Fazer tudo com alma e amor</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
@@ -155,7 +155,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="mt-8 inline-flex items-center gap-2 text-sm md:text-base text-slate-200 hover:text-white transition-colors drop-shadow-md"
           >
-            <span className="flex text-gold">
+            <span className="flex text-primary">
               {[...Array(5)].map((_, i) => (
                 <Star key={i} className="w-4 h-4 fill-current" />
               ))}
@@ -186,7 +186,7 @@ export default function Home() {
             viewport={{ once: true }}
             className="text-center mb-16 md:mb-24"
           >
-            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h2>
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h2>
             <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Serviços em destaque</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           </motion.div>
@@ -259,7 +259,7 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ duration: 1, ease: "easeOut" }}
           >
-            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Sobre a Marca</h2>
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Sobre a Marca</h2>
             <h3 className="text-4xl md:text-5xl font-black mb-8 leading-tight text-white font-display">Beleza com Intenção</h3>
             <p className="text-base md:text-lg text-slate-300 mb-6 leading-relaxed">
               A MERAKI Beauty Concept nasce do desejo de transformar o cuidado estético em uma experiência mais profunda, sensorial e significativa. Fundada por Tatianne Freitas e Ashaley Matos, a marca carrega em sua essência o significado da palavra Meraki: fazer tudo com alma, amor e intenção.
@@ -268,18 +268,18 @@ export default function Home() {
               Nosso propósito é elevar a autoestima através de um cuidado sofisticado, natural e intencional. Acreditamos que o verdadeiro luxo está na forma como as pessoas se sentem acolhidas, valorizadas e em paz consigo mesmas.
             </p>
             <p className="text-base md:text-lg text-slate-300 mb-10 leading-relaxed">
-              Fundadoras: <a className="text-gold font-bold hover:underline" href="https://www.instagram.com/tatiannefreitas_" target="_blank" rel="noopener noreferrer">Tatianne Freitas</a> e <a className="text-gold font-bold hover:underline" href="https://www.instagram.com/ashley.matos_" target="_blank" rel="noopener noreferrer">Ashaley Matos</a>.
+              Fundadoras: <a className="text-primary font-bold hover:underline" href="https://www.instagram.com/tatiannefreitas_" target="_blank" rel="noopener noreferrer">Tatianne Freitas</a> e <a className="text-primary font-bold hover:underline" href="https://www.instagram.com/ashley.matos_" target="_blank" rel="noopener noreferrer">Ashaley Matos</a>.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
-                  <BadgeCheck className="text-gold w-6 h-6" />
+                  <BadgeCheck className="text-primary w-6 h-6" />
                 </div>
                 <span className="font-bold text-white">Entrega Premium</span>
               </div>
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
-                  <BadgeCheck className="text-gold w-6 h-6" />
+                  <BadgeCheck className="text-primary w-6 h-6" />
                 </div>
                 <span className="font-bold text-white">Naturalidade</span>
               </div>
@@ -322,7 +322,7 @@ export default function Home() {
             viewport={{ once: true }}
             className="text-center mb-16 md:mb-24"
           >
-            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Depoimentos</h2>
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Depoimentos</h2>
             <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">O que dizem nossas clientes</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
             <a
@@ -331,7 +331,7 @@ export default function Home() {
               rel="noopener noreferrer"
               className="mt-6 inline-flex items-center gap-2 text-sm md:text-base text-slate-300 hover:text-white transition-colors"
             >
-              <span className="flex text-gold">
+              <span className="flex text-primary">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-4 h-4 fill-current" />
                 ))}
@@ -355,10 +355,10 @@ export default function Home() {
                 transition={{ delay: idx * 0.2 }}
                 className={`bg-white/5 backdrop-blur-md border ${testimonial.featured ? 'border-primary' : 'border-white/10'} shadow-2xl p-10 rounded-[2rem] relative group`}
               >
-                <Quote className="text-gold/10 w-20 h-20 absolute top-6 right-6 rotate-180 group-hover:text-gold/20 transition-colors" />
+                <Quote className="text-primary/10 w-20 h-20 absolute top-6 right-6 rotate-180 group-hover:text-primary/20 transition-colors" />
                 <div className="flex gap-1 mb-6">
                   {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="text-gold w-5 h-5 fill-current" />
+                    <Star key={i} className="text-primary w-5 h-5 fill-current" />
                   ))}
                 </div>
                 <p className="text-slate-300 italic mb-10 leading-relaxed relative z-10 text-base md:text-lg">
@@ -366,11 +366,11 @@ export default function Home() {
                 </p>
                 <div className="flex items-center gap-5">
                   <div className="w-14 h-14 rounded-2xl bg-primary/20 flex items-center justify-center rotate-3 group-hover:rotate-0 transition-transform">
-                    <span className="font-black text-gold text-xl">{testimonial.initial}</span>
+                    <span className="font-black text-primary text-xl">{testimonial.initial}</span>
                   </div>
                   <div>
                     <p className="font-black text-white text-lg">{testimonial.name}</p>
-                    <p className="text-xs font-bold text-gold uppercase tracking-widest">{testimonial.role}</p>
+                    <p className="text-xs font-bold text-primary uppercase tracking-widest">{testimonial.role}</p>
                   </div>
                 </div>
               </motion.div>
@@ -391,7 +391,7 @@ export default function Home() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Disponibilidade</h2>
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Disponibilidade</h2>
             <h3 className="text-4xl md:text-6xl font-black mb-12 text-slate-900 dark:text-white font-display">Reserve sua experiência</h3>
             <div className="bg-white dark:bg-white/5 p-4 md:p-8 rounded-[3rem] shadow-2xl border border-primary/20">
               <CalEmbed />
@@ -408,7 +408,7 @@ export default function Home() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Contato</h2>
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-4">Contato</h2>
             <h3 className="text-4xl md:text-5xl font-black mb-12 text-white font-display">Onde Estamos</h3>
             <div className="space-y-10">
               {[
@@ -419,12 +419,12 @@ export default function Home() {
               ].map((item, idx) => (
                 <div key={idx} className="flex items-start gap-6 group">
                   <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary transition-all duration-500">
-                    <item.icon className="text-gold group-hover:text-background-dark w-7 h-7 transition-colors" />
+                    <item.icon className="text-primary group-hover:text-background-dark w-7 h-7 transition-colors" />
                   </div>
                   <div>
                     <p className="font-black text-xl text-white mb-1">{item.title}</p>
                     {item.link ? (
-                      <a className="text-lg text-white/70 hover:text-gold transition-colors font-medium" href={item.link}>{item.content}</a>
+                      <a className="text-lg text-white/70 hover:text-primary transition-colors font-medium" href={item.link}>{item.content}</a>
                     ) : (
                       <p className="text-lg text-white/70 font-medium">{item.content}</p>
                     )}
@@ -480,25 +480,25 @@ export default function Home() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
             <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
             <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
-              <a className="hover:text-gold transition-colors" href="/servicos">Serviços</a>
-              <a className="hover:text-gold transition-colors" href="/termos">Termos de Uso</a>
-              <a className="hover:text-gold transition-colors" href="/privacidade">Privacidade</a>
+              <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
+              <a className="hover:text-primary transition-colors" href="/termos">Termos de Uso</a>
+              <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
             </div>
             <div className="flex gap-6 text-white/60">
-              <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+              <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                 <Instagram className="w-6 h-6" />
               </a>
-              <a href="https://www.facebook.com/merakibeautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+              <a href="https://www.facebook.com/merakibeautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                 <Facebook className="w-6 h-6" />
               </a>
-              <a href="https://wa.me/5584987658021" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">
+              <a href="https://wa.me/5584987658021" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                 <MessageCircle className="w-6 h-6" />
               </a>
             </div>
           </div>
           <div className="text-center pt-12 border-t border-white/5 text-white/40 text-sm">
             <p>© 2026 Meraki Beauty Concept. Todos os direitos reservados. Mossoró, RN.</p>
-            <p className="mt-4 text-gold font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
+            <p className="mt-4 text-primary font-black tracking-widest uppercase text-xs">Beleza com Intenção. Entrega com alma.</p>
           </div>
         </div>
       </footer>

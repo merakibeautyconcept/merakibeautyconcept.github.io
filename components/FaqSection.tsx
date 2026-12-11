@@ -66,7 +66,7 @@ export default function FaqSection() {
           viewport={{ once: true }}
           className="text-center mb-12 md:mb-16"
         >
-          <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Dúvidas frequentes</h2>
+          <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Dúvidas frequentes</h2>
           <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Perguntas e respostas</h3>
           <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
         </motion.div>
@@ -79,7 +79,7 @@ export default function FaqSection() {
             >
               <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-slate-900 dark:text-white text-base md:text-lg [&::-webkit-details-marker]:hidden">
                 {f.q}
-                <ChevronDown className="w-5 h-5 shrink-0 text-gold transition-transform group-open:rotate-180" />
+                <ChevronDown className="w-5 h-5 shrink-0 text-primary transition-transform group-open:rotate-180" />
               </summary>
               <p className="mt-3 text-slate-600 dark:text-slate-300 leading-relaxed">{f.a}</p>
             </details>
@@ -93,13 +93,13 @@ export default function FaqSection() {
           className="mt-12 bg-background-dark border border-primary/30 rounded-[2rem] p-8 md:p-10"
         >
           <div className="flex items-center gap-3 mb-5">
-            <CalendarCheck className="w-6 h-6 text-gold" />
+            <CalendarCheck className="w-6 h-6 text-primary" />
             <h4 className="text-2xl font-black text-white font-display">Política de agendamento</h4>
           </div>
           <ul className="space-y-3 text-slate-300 leading-relaxed">
             {POLICY.map((item) => (
               <li key={item} className="flex gap-3">
-                <span className="text-gold mt-0.5">•</span>
+                <span className="text-primary mt-0.5">•</span>
                 <span>{item}</span>
               </li>
             ))}

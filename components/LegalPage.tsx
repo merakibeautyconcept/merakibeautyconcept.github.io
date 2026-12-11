@@ -31,7 +31,7 @@ export default function LegalPage({
             transition={{ duration: 0.8 }}
             className="text-center mb-14"
           >
-            <h1 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">{eyebrow}</h1>
+            <h1 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">{eyebrow}</h1>
             <p className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white">{title}</p>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full mb-6"></div>
             <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg">{subtitle}</p>

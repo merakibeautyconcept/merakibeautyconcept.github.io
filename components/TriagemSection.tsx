@@ -93,7 +93,7 @@ export default function TriagemSection() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <h2 className="text-gold font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Atendimento personalizado</h2>
+          <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Atendimento personalizado</h2>
           <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">Conte pra gente o que você procura</h3>
           <p className="text-slate-300 max-w-2xl mx-auto">
             Responda em menos de 1 minuto e chegue no nosso WhatsApp já com tudo organizado.
@@ -143,7 +143,7 @@ export default function TriagemSection() {
           {pronto ? (
             <div className="bg-primary/10 border border-primary/30 rounded-3xl p-5">
               <p className="flex items-center gap-2 font-bold text-slate-900 dark:text-white mb-2">
-                <Sparkles className="w-5 h-5 text-gold" /> Sua mensagem está pronta:
+                <Sparkles className="w-5 h-5 text-primary" /> Sua mensagem está pronta:
               </p>
               <pre className="whitespace-pre-wrap text-sm text-slate-700 dark:text-slate-200 font-sans mb-5">{mensagem}</pre>
               <a

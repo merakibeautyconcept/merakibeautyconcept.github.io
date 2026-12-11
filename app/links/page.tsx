@@ -48,10 +48,10 @@ export default function LinksPage() {
         />
         <div className="flex items-center gap-2 mb-2">
           <h1 className="text-2xl font-black tracking-tighter uppercase text-white">
-            Meraki <span className="text-gold">Beauty Concept</span>
+            Meraki <span className="text-primary">Beauty Concept</span>
           </h1>
         </div>
-        <p className="text-gold font-bold tracking-[0.3em] uppercase text-xs mb-2">Beleza com Intenção</p>
+        <p className="text-primary font-bold tracking-[0.3em] uppercase text-xs mb-2">Beleza com Intenção</p>
         <p className="text-white/60 text-sm mb-10">
           Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN · Domingo a sábado, 07h às 21h
         </p>
@@ -66,7 +66,7 @@ export default function LinksPage() {
               className="flex items-center gap-4 w-full bg-white/5 hover:bg-white/10 border border-white/10 hover:border-primary rounded-3xl p-5 transition-all text-left"
             >
               <div className="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center shrink-0">
-                <link.icon className="text-gold w-6 h-6" />
+                <link.icon className="text-primary w-6 h-6" />
               </div>
               <div>
                 <p className="font-black text-white text-lg">{link.title}</p>
