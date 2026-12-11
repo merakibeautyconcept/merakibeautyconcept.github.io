@@ -10,11 +10,9 @@ import {
   Play, 
   Quote, 
   Star, 
-  Calendar, 
   MapPin, 
   Phone, 
   Clock, 
-  Wallet,
   Map as MapIcon, 
   Instagram, 
   Facebook,
@@ -25,72 +23,12 @@ import { motion, AnimatePresence } from 'motion/react';
 import CalEmbed from '@/components/CalEmbed';
 import GoogleMap from '@/components/GoogleMap';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { HIGHLIGHT_TITLES, SERVICES, ServiceCard } from '@/components/services';
 
 const HERO_IMAGES = [
   "/assets/banner.jpg",
   "/assets/banner2.jpeg"
 ];
-
-type ServiceMediaItem = { image?: string; video?: string };
-
-function ServiceMedia({ media, title }: { media: ServiceMediaItem[]; title: string }) {
-  const [idx, setIdx] = useState(0);
-  const item = media[idx];
-  const prev = () => setIdx((idx - 1 + media.length) % media.length);
-  const next = () => setIdx((idx + 1) % media.length);
-  return (
-    <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
-      {item.video ? (
-        <video
-          key={item.video}
-          className="absolute inset-0 w-full h-full object-cover"
-          src={item.video}
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
-      ) : (
-        <Image
-          alt={title}
-          className="object-cover"
-          src={item.image as string}
-          fill
-          referrerPolicy="no-referrer"
-          unoptimized
-        />
-      )}
-      {media.length > 1 && (
-        <>
-          <button
-            onClick={prev}
-            aria-label="Mídia anterior"
-            className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 text-white text-lg leading-none flex items-center justify-center"
-          >
-            ‹
-          </button>
-          <button
-            onClick={next}
-            aria-label="Próxima mídia"
-            className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/40 text-white text-lg leading-none flex items-center justify-center"
-          >
-            ›
-          </button>
-          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-1.5">
-            {media.map((_, i) => (
-              <button
-                key={i}
-                onClick={() => setIdx(i)}
-                aria-label={`Ver mídia ${i + 1}`}
-                className={`w-2 h-2 rounded-full ${i === idx ? "bg-white" : "bg-white/50"}`}
-              />
-            ))}
-          </div>
-        </>
-      )}
-    </div>
-  );
-}
 
 export default function Home() {
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
@@ -116,7 +54,7 @@ export default function Home() {
                 Início
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#servicos">
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/servicos">
                 Serviços
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
@@ -204,7 +142,7 @@ export default function Home() {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <a className="bg-primary text-background-dark px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-primary/90 transition-all shadow-xl shadow-primary/20" href="#agendamento">Ver Disponibilidade</a>
-            <a className="border border-white/30 backdrop-blur-sm text-white px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/10 transition-all" href="#servicos">Nossos Serviços</a>
+            <a className="border border-white/30 backdrop-blur-sm text-white px-8 py-3 md:px-10 md:py-4 rounded-xl font-bold text-base md:text-lg hover:bg-white/10 transition-all" href="/servicos">Nossos Serviços</a>
           </motion.div>
           <motion.a
             initial={{ opacity: 0, y: 20 }}
@@ -247,7 +185,7 @@ export default function Home() {
             className="text-center mb-16 md:mb-24"
           >
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">O que fazemos</h2>
-            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white">Serviços Exclusivos</h3>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white">Serviços em destaque</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           </motion.div>
           
@@ -264,100 +202,17 @@ export default function Home() {
                 }
               }
             }}
-            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto"
           >
-            {[
-              { title: "Esmaltação Tradicional", tagline: "Troca rápida do esmalte para renovar a cor.", includes: ["Troca do esmalte tradicional (mãos ou pés)"], duration: "15 a 30 minutos", price: "R$ 20,00" },
-              { image: "/assets/manicure-essencial.jpg", title: "Manicure Essencial", tagline: "Uma experiência de cuidado e beleza para suas mãos.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 40,00" },
-              { image: "/assets/pedicure-essencial.jpg", title: "Pedicure Essencial", tagline: "Uma experiência de cuidado e beleza para seus pés.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Hidratação das cutículas"], duration: "30 minutos a 1 hora", price: "R$ 60,00" },
-              { image: "/assets/blindagem-em-gel.jpg", title: "Blindagem em Gel", tagline: "Proteção e força para a unha natural, sem alongar.", includes: ["Cutilagem com brocas", "Gel base estrutural Bluwe", "Esmaltação em gel", "Hidratação das cutículas", "Velaterapia"], duration: "60 a 90 minutos", price: "R$ 80,00" },
-              { video: "/assets/banho-em-gel.mp4", title: "Banho em Gel", tagline: "Mais brilho, proteção e durabilidade para unhas já compridas.", includes: ["Cutilagem com brocas", "Gel construtor", "Esmaltação em gel", "Hidratação das cutículas", "Velaterapia"], duration: "1 a 2 horas", price: "R$ 100,00" },
-              { media: [{ image: "/assets/alongamento-em-gel-1.jpg" }, { image: "/assets/alongamento-em-gel-2.jpg" }, { image: "/assets/alongamento-em-gel-3.jpg" }], title: "Alongamento Natural", tagline: "Unhas maiores, com acabamento natural e elegante, indolor e sem lixamento excessivo.", includes: ["Cutilagem com brocas", "Alongamento em gel", "Esmaltação em gel", "Hidratação das cutículas", "Velaterapia"], duration: "3 a 4 horas", price: "R$ 180,00" },
-              { media: [{ image: "/assets/manutencao-do-gel-1.jpg" }, { image: "/assets/manutencao-do-gel-2.jpg" }], title: "Manutenção do Gel", tagline: "Remoção do gel sem lixamento excessivo.", includes: ["Reconstrução do gel", "Esmaltação em gel", "Hidratação das cutículas", "Velaterapia"], duration: "2 a 3 horas (a cada 30 dias)", price: "R$ 130,00" },
-              { video: "/assets/remocao-do-gel.mp4", title: "Remoção do Gel", tagline: "Volte à unha natural com segurança.", includes: ["Remoção do gel"], duration: "15 a 30 minutos", price: "R$ 30,00" },
-              { video: "/assets/cutilagem-com-brocas-final.mp4", title: "Cutilagem com Brocas", tagline: "Cutícula limpa, sem alicate e sem cortes.", includes: ["Cutilagem com brocas", "Processo indolor", "Sem alicate e sem cortes", "Menor risco de contaminação"], duration: "15 a 30 minutos", price: "R$ 30,00" },
-              { media: [{ image: "/assets/quartzo-rosa-moment-1.jpg" }, { image: "/assets/quartzo-rosa-moment-2.jpg" }, { video: "/assets/quartzo-rosa-moment-video.mp4" }], title: "Quartzo Rosa Moment", tagline: "Uma experiência sensorial e aromática só sua.", includes: ["Espuma higienizadora da linha Premium", "Sensorial com bolinhas", "Jelly Spa ou escalda pés (você escolhe)", "Hidratação profunda antiestresse", "Reflexologia com massageadores", "Aromaterapia", "Cutilagem com brocas", "Esmaltação tradicional", "Finalização com linha Avatin Figo"], duration: "1 a 2 horas", price: "R$ 160,00" },
-              { title: "Podal Premium", tagline: "O cuidado completo para pés renovados e macios.", includes: ["Cutilagem com brocas", "Esmaltação tradicional", "Esfoliação", "Hidratação", "Óleo nutritivo nas cutículas"], duration: "60 a 90 minutos", price: "R$ 80,00" },
-              { media: [{ image: "/assets/plastica-dos-pes-broca.jpg" }, { image: "/assets/plastica-dos-pes-antes.jpg" }, { image: "/assets/plastica-dos-pes-depois.jpg" }], title: "Plástica dos Pés", tagline: "Pés renovados, livres de calos e ressecamento.", includes: ["Lixamento técnico", "Lixamento químico", "Remoção de calos e calosidades"], duration: "60 a 90 minutos", price: "R$ 60,00" },
-              { image: "/assets/escalda-pes.jpg", title: "Escalda Pés", tagline: "Um momento de calma, relaxamento e equilíbrio.", includes: ["Blend de sais, ervas e óleos essenciais", "Imersão em água morna"], duration: "15 a 30 minutos", price: "R$ 40,00" },
-              { media: [{ image: "/assets/jelly-spa-1.jpg" }, { image: "/assets/jelly-spa-2.jpg" }, { image: "/assets/jelly-spa-3.jpg" }], title: "Jelly Spa", tagline: "Relaxamento e cuidado para os seus pés.", includes: ["Gel terapêutico", "Óleos essenciais"], duration: "15 a 30 minutos", price: "R$ 40,00" },
-              { media: [{ video: "/assets/reflexologia-vela-video.mp4" }, { video: "/assets/reflexologia-video.mp4" }, { video: "/assets/reflexologia-massagem-maos.mp4" }], title: "Reflexologia", tagline: "Terapia para alívio de dores e bem-estar.", includes: ["Massageadores", "Massagem com as mãos", "Velaterapia com vela de maracujá"], duration: "15 a 30 minutos", price: "R$ 60,00" },
-              { title: "Esfoliação + Hidratação", tagline: "Pele renovada e nutrida, nos pés e nas mãos.", includes: ["Esfoliação (remove a pele morta)", "Hidratação profunda"], duration: "15 a 30 minutos", price: "R$ 30,00" }
-            ].map((service, idx) => (
-              <motion.div 
-                key={idx}
-                variants={{
-                  hidden: { opacity: 0, y: 30, scale: 0.9 },
-                  visible: { opacity: 1, y: 0, scale: 1 }
-                }}
-                whileHover={{ y: -10, transition: { duration: 0.2 } }}
-                className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500"
-              >
-                {"media" in service && service.media ? (
-                  <ServiceMedia media={service.media} title={service.title} />
-                ) : "video" in service && service.video ? (
-                  <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
-                    <video
-                      className="absolute inset-0 w-full h-full object-cover"
-                      src={service.video}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                    />
-                  </div>
-                ) : "image" in service && service.image ? (
-                  <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8">
-                    <Image
-                      alt={service.title}
-                      className="object-cover"
-                      src={service.image}
-                      fill
-                      referrerPolicy="no-referrer"
-                      unoptimized
-                    />
-                  </div>
-                ) : null}
-                <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white">{service.title}</h4>
-                <>
-                    <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">
-                      {service.tagline}
-                    </p>
-                    <div className="border-t border-slate-200 dark:border-white/10 mt-6 pt-6">
-                      <p className="font-bold text-slate-900 dark:text-white mb-3">O que está incluso</p>
-                      <ul className="space-y-2">
-                        {service.includes.map((item, i) => (
-                          <li key={i} className="flex items-start gap-2 text-slate-600 dark:text-slate-400 text-sm md:text-base">
-                            <span className="text-primary">•</span>
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div className="border-t border-slate-200 dark:border-white/10 mt-6 pt-6 space-y-4">
-                      <div className="flex items-center gap-3">
-                        <Clock className="w-5 h-5 text-slate-400 shrink-0" />
-                        <div>
-                          <p className="font-bold text-slate-900 dark:text-white">Duração</p>
-                          <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base">{service.duration}</p>
-                        </div>
-                      </div>
-                      <div className="flex items-center gap-3">
-                        <Wallet className="w-5 h-5 text-slate-400 shrink-0" />
-                        <div>
-                          <p className="font-bold text-slate-900 dark:text-white">Investimento</p>
-                          <p className="text-primary font-black text-lg">{service.price}</p>
-                        </div>
-                      </div>
-                    </div>
-                    <a href="#agendamento" className="mt-6 flex items-center justify-center gap-2 bg-primary text-background-dark px-5 py-3 rounded-full font-black text-sm shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
-                      <Calendar className="w-4 h-4" />
-                      Agende agora
-                    </a>
-                  </>
-              </motion.div>
+            {SERVICES.filter((service) => HIGHLIGHT_TITLES.includes(service.title)).map((service) => (
+              <ServiceCard key={service.title} service={service} />
             ))}
           </motion.div>
+          <div className="text-center mt-14">
+            <a href="/servicos" className="inline-flex items-center justify-center gap-2 bg-primary text-background-dark px-8 py-3 md:px-10 md:py-4 rounded-full font-black text-base md:text-lg shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+              Ver todos os serviços
+            </a>
+          </div>
         </div>
       </section>
 
@@ -468,6 +323,20 @@ export default function Home() {
             <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Depoimentos</h2>
             <h3 className="text-4xl md:text-5xl font-black mb-4 text-white">O que dizem nossas clientes</h3>
             <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
+            <a
+              href="https://maps.google.com/maps?cid=2701793817327594620"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-6 inline-flex items-center gap-2 text-sm md:text-base text-slate-300 hover:text-white transition-colors"
+            >
+              <span className="flex text-primary">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-4 h-4 fill-current" />
+                ))}
+              </span>
+              <span><strong className="text-white font-bold">5,0</strong> no Google • 27 avaliações</span>
+              <span className="underline underline-offset-4">Ver todas</span>
+            </a>
           </motion.div>
           
           <div className="grid md:grid-cols-3 gap-8 md:gap-12">
@@ -604,11 +473,6 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center gap-12 mb-16">
             <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
-            <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
-              <a className="hover:text-primary transition-colors" href="#">Termos de Uso</a>
-              <a className="hover:text-primary transition-colors" href="#">Privacidade</a>
-              <a className="hover:text-primary transition-colors" href="#">Suporte</a>
-            </div>
             <div className="flex gap-6 text-white/60">
               <a href="https://www.instagram.com/meraki.beautyconcept" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
                 <Instagram className="w-6 h-6" />

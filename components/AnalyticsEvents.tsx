@@ -14,7 +14,7 @@ export default function AnalyticsEvents() {
       if (typeof gtag !== 'function') return;
       if (href.includes('wa.me')) {
         gtag('event', 'whatsapp_click', { link_url: href });
-      } else if (href === '#agendamento') {
+      } else if (href.endsWith('#agendamento')) {
         gtag('event', 'booking_click', { link_url: href });
       }
     };
