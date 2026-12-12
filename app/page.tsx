@@ -127,7 +127,7 @@ export default function Home() {
             transition={{ delay: 0.4 }}
             className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
           >
-            Meraki Beauty Concept:<br/><span className="block mt-2 text-2xl md:text-3xl lg:text-4xl text-primary italic md:drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">Fazer Tudo com Alma e Amor</span>
+            Meraki Beauty Concept:<br/><span className="block mt-3 font-sans text-xl md:text-2xl lg:text-3xl font-medium italic tracking-wide text-[#C6A15B] md:drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">Beleza com Intenção</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 30 }}
