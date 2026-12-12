@@ -135,7 +135,7 @@ export default function Home() {
             transition={{ delay: 0.6 }}
             className="text-base md:text-lg text-slate-200 mb-10 max-w-2xl mx-auto drop-shadow-md"
           >
-            Cuidado estético como experiência sensorial e significativa em Mossoró.
+            Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa.
           </motion.p>
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
