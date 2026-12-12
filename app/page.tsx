@@ -127,16 +127,8 @@ export default function Home() {
             transition={{ delay: 0.4 }}
             className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-tight drop-shadow-lg font-display"
           >
-            Meraki Beauty Concept:<br/><span className="block mt-3 font-sans text-xl md:text-2xl lg:text-3xl font-medium italic tracking-wide text-[#C6A15B] md:drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">Beleza com Intenção</span>
+            Meraki Beauty Concept:<br/><span className="block mt-4 text-primary font-bold tracking-[0.3em] uppercase text-sm md:text-base">Beleza com Intenção</span>
           </motion.h1>
-          <motion.p 
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.6 }}
-            className="text-base md:text-lg text-slate-200 mb-10 max-w-2xl mx-auto drop-shadow-md"
-          >
-            Transformamos o cuidado estético em uma experiência profunda, sensorial e significativa. Sofisticação, naturalidade e intencionalidade em Mossoró.
-          </motion.p>
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
