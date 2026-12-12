@@ -132,7 +132,7 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
         visible: { opacity: 1, y: 0, scale: 1 },
       }}
       whileHover={{ y: -10, transition: { duration: 0.2 } }}
-      className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 rounded-3xl group hover:border-primary transition-all duration-500 flex flex-col"
+      className="bg-white dark:bg-white/5 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-10 lg:p-6 rounded-3xl group hover:border-primary transition-all duration-500 flex flex-col"
     >
       {service.media ? (
         <ServiceMedia media={service.media} title={service.title} />
@@ -158,7 +158,11 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
             unoptimized
           />
         </div>
-      ) : null}
+      ) : (
+        <div className="hidden lg:flex relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-8 bg-nude/60 items-center justify-center">
+          <span className="text-primary font-bold tracking-[0.2em] uppercase text-xs">Foto em breve</span>
+        </div>
+      )}
       {service.badge && (
         <span className="inline-flex self-start items-center gap-1.5 bg-primary text-background-dark text-xs font-black uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
           {service.badge}
@@ -173,7 +177,7 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
         <ul className="space-y-2">
           {service.includes.map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-slate-600 dark:text-slate-400 text-sm md:text-base">
-              <span className="text-primary">•</span>
+              <span className="text-primary shrink-0">•</span>
               {item}
             </li>
           ))}
@@ -196,11 +200,11 @@ export function ServiceCard({ service, bookingHref = '#agendamento' }: { service
         </div>
       </div>
       <div className="mt-auto pt-6 flex gap-3">
-        <a href={bookingHref} className="flex-1 flex items-center justify-center gap-2 bg-primary text-background-dark px-4 py-3 rounded-full font-black text-sm shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all whitespace-nowrap">
+        <a href={bookingHref} className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 bg-primary text-background-dark px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all whitespace-nowrap">
           <Calendar className="w-4 h-4 shrink-0" />
           Agende agora
         </a>
-        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex-1 flex items-center justify-center gap-2 border-2 border-primary/50 text-slate-900 dark:text-white px-4 py-3 rounded-full font-black text-sm hover:bg-primary/10 transition-all whitespace-nowrap">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 border-2 border-primary/50 text-slate-900 dark:text-white px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs hover:bg-primary/10 transition-all whitespace-nowrap">
           <MessageCircle className="w-4 h-4 shrink-0" />
           WhatsApp
         </a>

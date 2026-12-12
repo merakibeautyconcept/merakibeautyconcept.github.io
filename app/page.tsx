@@ -353,7 +353,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.2 }}
-                className={`bg-white/5 backdrop-blur-md border ${testimonial.featured ? 'border-primary' : 'border-white/10'} shadow-2xl p-10 rounded-[2rem] relative group`}
+                className={`bg-white/5 backdrop-blur-md border ${testimonial.featured ? 'border-primary' : 'border-white/10'} shadow-2xl p-10 rounded-[2rem] relative group lg:flex lg:flex-col lg:h-full`}
               >
                 <Quote className="text-primary/10 w-20 h-20 absolute top-6 right-6 rotate-180 group-hover:text-primary/20 transition-colors" />
                 <div className="flex gap-1 mb-6">
@@ -364,13 +364,13 @@ export default function Home() {
                 <p className="text-slate-300 italic mb-10 leading-relaxed relative z-10 text-base md:text-lg">
                   &quot;{testimonial.text}&quot;
                 </p>
-                <div className="flex items-center gap-5">
+                <div className="flex items-center gap-5 lg:mt-auto">
                   <div className="w-14 h-14 rounded-2xl bg-primary/20 flex items-center justify-center rotate-3 group-hover:rotate-0 transition-transform">
                     <span className="font-black text-primary text-xl">{testimonial.initial}</span>
                   </div>
                   <div>
                     <p className="font-black text-white text-lg">{testimonial.name}</p>
-                    <p className="text-xs font-bold text-primary uppercase tracking-widest">{testimonial.role}</p>
+                    <p className="text-xs font-bold text-primary uppercase tracking-widest whitespace-nowrap">{testimonial.role}</p>
                   </div>
                 </div>
               </motion.div>
@@ -412,7 +412,7 @@ export default function Home() {
             <h3 className="text-4xl md:text-5xl font-black mb-12 text-white font-display">Onde Estamos</h3>
             <div className="space-y-10">
               {[
-                { icon: MapPin, title: "Endereço", content: "Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN, 59606-040", link: null },
+                { icon: MapPin, title: "Endereço", content: "Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN, 59606‑040", link: null },
                 { icon: Phone, title: "Telefone", content: "+55 (84) 9 8765-8021", link: "tel:55084987658021" },
                 { icon: MessageCircle, title: "E-mail", content: "merakibeautconcept@gmail.com", link: "mailto:merakibeautconcept@gmail.com" },
                 { icon: Clock, title: "Horário", content: "Domingo a sábado: 07:00 - 21:00", link: null }
