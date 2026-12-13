@@ -11,11 +11,13 @@ export default function AnalyticsEvents() {
       if (!anchor) return;
       const href = anchor.getAttribute('href') || '';
       const gtag = (window as any).gtag;
-      if (typeof gtag !== 'function') return;
+      const fbq = (window as any).fbq;
       if (href.includes('wa.me')) {
-        gtag('event', 'whatsapp_click', { link_url: href });
+        if (typeof gtag === 'function') gtag('event', 'whatsapp_click', { link_url: href });
+        if (typeof fbq === 'function') fbq('track', 'Contact');
       } else if (href.endsWith('#agendamento')) {
-        gtag('event', 'booking_click', { link_url: href });
+        if (typeof gtag === 'function') gtag('event', 'booking_click', { link_url: href });
+        if (typeof fbq === 'function') fbq('track', 'Lead');
       }
     };
     document.addEventListener('click', handler);
