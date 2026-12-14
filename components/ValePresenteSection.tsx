@@ -33,11 +33,11 @@ export default function ValePresenteSection() {
           className="relative"
         >
           <div className="absolute -top-6 -left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
-          <div className="relative z-10 w-full aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl -skew-y-1">
+          <div className="relative z-10 w-full aspect-[800/1229] max-w-md mx-auto md:max-w-none rounded-[2.5rem] overflow-hidden shadow-2xl -skew-y-1">
             <Image
               alt="Vale Presente Meraki Beauty Concept"
               className="object-cover"
-              src="/assets/vale-presente-dona-v2.jpg"
+              src="/assets/vale-presente-dona-v2.svg"
               fill
               referrerPolicy="no-referrer"
               unoptimized

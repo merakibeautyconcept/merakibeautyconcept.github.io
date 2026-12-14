@@ -70,12 +70,12 @@ export default function ValePresentePopup() {
               <X className="w-6 h-6" />
             </button>
 
-            <div className="relative w-full aspect-[16/11] overflow-hidden">
+            <div className="relative w-full aspect-[4/5] overflow-hidden">
               <Image
                 alt="Vale Presente Meraki Beauty Concept"
                 className="object-cover"
-                style={{ objectPosition: '50% 54%' }}
-                src="/assets/vale-presente-dona-v2.jpg"
+                style={{ objectPosition: '50% 35%' }}
+                src="/assets/vale-presente-dona-v2.svg"
                 fill
                 referrerPolicy="no-referrer"
                 unoptimized
