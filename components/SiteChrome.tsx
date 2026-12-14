@@ -7,6 +7,7 @@ import { motion } from 'motion/react';
 const NAV = [
   { label: 'Início', href: '/' },
   { label: 'Serviços', href: '/servicos' },
+  { label: 'Experiência', href: '/experiencia' },
   { label: 'Vale Presente', href: '/#vale-presente' },
   { label: 'Sobre', href: '/#sobre' },
   { label: 'Agendamento', href: '/#agendamento' },
@@ -53,6 +54,7 @@ export function SiteFooter() {
           <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
           <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
             <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
+            <a className="hover:text-primary transition-colors" href="/experiencia">Experiência</a>
             <a className="hover:text-primary transition-colors" href="/termos">Termos de Uso</a>
             <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
           </div>

@@ -26,7 +26,6 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import { HIGHLIGHT_TITLES, SERVICES, ServiceCard } from '@/components/services';
 import FaqSection from '@/components/FaqSection';
 import TriagemSection from '@/components/TriagemSection';
-import ExperienciaSection from '@/components/ExperienciaSection';
 import CombosSection from '@/components/CombosSection';
 import ValePresenteSection from '@/components/ValePresenteSection';
 import ValePresentePopup from '@/components/ValePresentePopup';
@@ -62,6 +61,10 @@ export default function Home() {
               </a>
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/servicos">
                 Serviços
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
+              </a>
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/experiencia">
+                Experiência
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#vale-presente">
@@ -226,11 +229,9 @@ export default function Home() {
         </div>
       </section>
 
-      <ExperienciaSection />
+      <ValePresenteSection />
 
       <CombosSection />
-
-      <ValePresenteSection />
 
       {/* About Section */}
       <section className="py-20 md:py-24 bg-background-dark overflow-hidden" id="sobre">
@@ -495,6 +496,7 @@ export default function Home() {
             <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
             <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
               <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
+              <a className="hover:text-primary transition-colors" href="/experiencia">Experiência</a>
               <a className="hover:text-primary transition-colors" href="/termos">Termos de Uso</a>
               <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
             </div>

@@ -104,6 +104,9 @@ export default function ValePresentePopup() {
                   <p className="text-slate-600 dark:text-slate-300 text-xs mt-1.5 leading-snug">Cobre o Quartzo Rosa Moment</p>
                 </div>
               </div>
+              <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
+                Cartão + embalagem <strong className="font-black">R$ 15,00</strong> — <strong className="font-black">grátis em recargas a partir de R$ 200,00</strong> 🤎✨
+              </p>
               <p className="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-widest mb-6">
                 Cartão recarregável · Validade de 6 meses
               </p>

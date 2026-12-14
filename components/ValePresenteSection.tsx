@@ -69,8 +69,11 @@ export default function ValePresenteSection() {
           <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-6 leading-relaxed">
             Um cartão presente recarregável para você presentear alguém especial com um momento de cuidado e experiência: unhas, spa e aquele tempo só dela.
           </p>
-          <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-10 leading-relaxed">
+          <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-4 leading-relaxed">
             Você escolhe o valor da recarga e ela agenda quando quiser: o cartão vale por <strong className="font-black">6 meses</strong> e pode ser usado em qualquer serviço da Meraki.
+          </p>
+          <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-10 leading-relaxed">
+            Cartão + embalagem de presente: <strong className="font-black">R$ 15,00</strong> — e sai <strong className="font-black">grátis em recargas a partir de R$ 200,00</strong> 🤎✨
           </p>
 
           <div className="space-y-4 mb-12">
