@@ -75,7 +75,7 @@ export default function ValePresentePopup() {
                 alt="Vale Presente Meraki Beauty Concept"
                 className="object-cover"
                 style={{ objectPosition: '50% 54%' }}
-                src="/assets/vale-presente-dona.jpg"
+                src="/assets/vale-presente-dona-v2.jpg"
                 fill
                 referrerPolicy="no-referrer"
                 unoptimized

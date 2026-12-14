@@ -23,7 +23,7 @@ const ANCORAS = [
 
 export default function ValePresenteSection() {
   return (
-    <section className="py-20 md:py-24 px-4 bg-nude/50 dark:bg-background-dark overflow-hidden" id="vale-presente">
+    <section className="py-20 md:py-24 px-4 bg-nude dark:bg-background-dark overflow-hidden" id="vale-presente">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 md:gap-24 items-center">
         <motion.div
           initial={{ opacity: 0, x: -100 }}
@@ -37,7 +37,7 @@ export default function ValePresenteSection() {
             <Image
               alt="Vale Presente Meraki Beauty Concept"
               className="object-cover"
-              src="/assets/vale-presente-dona.jpg"
+              src="/assets/vale-presente-dona-v2.jpg"
               fill
               referrerPolicy="no-referrer"
               unoptimized
