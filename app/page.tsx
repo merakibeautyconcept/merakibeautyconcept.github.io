@@ -26,6 +26,10 @@ import WhatsAppButton from '@/components/WhatsAppButton';
 import { HIGHLIGHT_TITLES, SERVICES, ServiceCard } from '@/components/services';
 import FaqSection from '@/components/FaqSection';
 import TriagemSection from '@/components/TriagemSection';
+import ExperienciaSection from '@/components/ExperienciaSection';
+import CombosSection from '@/components/CombosSection';
+import ValePresenteSection from '@/components/ValePresenteSection';
+import ValePresentePopup from '@/components/ValePresentePopup';
 
 const HERO_IMAGES = [
   "/assets/banner.jpg",
@@ -58,6 +62,10 @@ export default function Home() {
               </a>
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/servicos">
                 Serviços
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
+              </a>
+              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#vale-presente">
+                Vale Presente
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#sobre">
@@ -160,7 +168,7 @@ export default function Home() {
                 <Star key={i} className="w-4 h-4 fill-current" />
               ))}
             </span>
-            <span><strong className="text-white font-bold">5,0</strong> no Google • 27 avaliações</span>
+            <span><strong className="text-white font-bold">5,0</strong> no Google • 28 avaliações</span>
           </motion.a>
           
           {/* Carousel Indicators */}
@@ -217,6 +225,12 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <ExperienciaSection />
+
+      <CombosSection />
+
+      <ValePresenteSection />
 
       {/* About Section */}
       <section className="py-20 md:py-24 bg-background-dark overflow-hidden" id="sobre">
@@ -336,7 +350,7 @@ export default function Home() {
                   <Star key={i} className="w-4 h-4 fill-current" />
                 ))}
               </span>
-              <span><strong className="text-white font-bold">5,0</strong> no Google • 27 avaliações</span>
+              <span><strong className="text-white font-bold">5,0</strong> no Google • 28 avaliações</span>
               <span className="underline underline-offset-4">Ver Todas</span>
             </a>
           </motion.div>
@@ -503,6 +517,7 @@ export default function Home() {
         </div>
       </footer>
       <WhatsAppButton />
+      <ValePresentePopup />
     </div>
 
   );
