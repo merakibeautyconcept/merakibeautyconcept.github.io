@@ -30,7 +30,7 @@ const COMBOS: Combo[] = [
     ],
     duration: 'Alongamento: 3 a 4 horas · Manutenção: 2 a 3 horas, a cada 30 dias',
     price: 'R$ 310,00',
-    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo, consulte pelo WhatsApp 🤎✨',
     whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Alongamento + Manutenção 🤎✨',
   },
   {
@@ -45,12 +45,12 @@ const COMBOS: Combo[] = [
     ],
     duration: '1 hora e 30 minutos a 2 horas e 30 minutos, na mesma visita',
     price: 'R$ 140,00',
-    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo, consulte pelo WhatsApp 🤎✨',
     whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Blindagem + Pedicure Essencial 🤎✨',
   },
   {
     title: 'Quartzo Rosa Moment + Blindagem',
-    tagline: 'A experiência sensorial completa, da cabeça aos pés — literalmente.',
+    tagline: 'A experiência sensorial completa, da cabeça aos pés, literalmente.',
     image: '/assets/quartzo-rosa-moment-1.jpg',
     includes: [
       'Quartzo Rosa Moment (R$ 160,00)',
@@ -60,7 +60,7 @@ const COMBOS: Combo[] = [
     ],
     duration: '2 a 3 horas e 30 minutos, na mesma visita',
     price: 'R$ 240,00',
-    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo, consulte pelo WhatsApp 🤎✨',
     whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Quartzo Rosa Moment + Blindagem 🤎✨',
   },
 ];
@@ -150,7 +150,7 @@ export default function CombosSection() {
           <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Combos Meraki</h3>
           <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           <p className="text-base md:text-lg text-slate-600 dark:text-slate-300 mt-8 max-w-2xl mx-auto leading-relaxed">
-            Os combos que as clientes mais procuram: combinações pensadas para você viver a experiência inteira — mãos, pés e aquele tempo só seu — com condições especiais para quem fecha o combo.
+            Os combos que as clientes mais procuram: combinações pensadas para você viver a experiência inteira, com mãos, pés e aquele tempo só seu, e condições especiais para quem fecha o combo.
           </p>
         </motion.div>
 

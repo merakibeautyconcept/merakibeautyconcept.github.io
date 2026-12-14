@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: '/servicos',
   },
   openGraph: {
-    title: 'Serviços | Meraki Beauty Concept — Mossoró-RN',
+    title: 'Serviços | Meraki Beauty Concept, Mossoró-RN',
     description:
       'Serviços Essenciais, serviços em gel e experiências de spa no Boa Vista, Mossoró-RN. Blindagem em Gel, Quartzo Rosa Moment e muito mais, com hora marcada.',
     url: '/servicos',

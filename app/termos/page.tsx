@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import TermosPage from '@/components/TermosPage';
 
 export const metadata: Metadata = {
-  title: 'Termos de Uso | Meraki Beauty Concept — Mossoró-RN',
+  title: 'Termos de Uso | Meraki Beauty Concept, Mossoró-RN',
   description:
     'Regras de agendamento da Meraki Beauty Concept em Mossoró-RN: sinal de reserva via Pix, pontualidade, cancelamento, remarcação, acompanhantes e formas de pagamento.',
   alternates: {

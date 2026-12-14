@@ -358,9 +358,9 @@ export default function Home() {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
             {[
-              { name: "Erica Daiana", role: "Cliente — Avaliação no Google", initial: "ED", text: "Maravilhoso atendimento, saí relaxada, um verdadeiro spa, amei 🥰" },
-              { name: "Monyque Tavares", role: "Cliente — Avaliação no Google", initial: "MT", text: "O melhor salão de Mossoró. Atendimento vip, um verdadeiro momento para se conectar consigo mesmo e viver uma imersão de bons momentos. Técnicas exclusivas para cada demanda. A Meraki é um sentimento que todos merecem sentir!!", featured: true },
-              { name: "Duda Salvador", role: "Cliente — Avaliação no Google", initial: "DS", text: "Serviço impecável e atendimento excelente, superou todas as minhas expectativas, recomendo de olhos fechados sempre!!! ❤️" }
+              { name: "Erica Daiana", role: "Cliente, Avaliação no Google", initial: "ED", text: "Maravilhoso atendimento, saí relaxada, um verdadeiro spa, amei 🥰" },
+              { name: "Monyque Tavares", role: "Cliente, Avaliação no Google", initial: "MT", text: "O melhor salão de Mossoró. Atendimento vip, um verdadeiro momento para se conectar consigo mesmo e viver uma imersão de bons momentos. Técnicas exclusivas para cada demanda. A Meraki é um sentimento que todos merecem sentir!!", featured: true },
+              { name: "Duda Salvador", role: "Cliente, Avaliação no Google", initial: "DS", text: "Serviço impecável e atendimento excelente, superou todas as minhas expectativas, recomendo de olhos fechados sempre!!! ❤️" }
             ].map((testimonial, idx) => (
               <motion.div 
                 key={idx}

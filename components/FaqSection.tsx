@@ -26,7 +26,7 @@ const FAQS = [
   },
   {
     q: 'Onde fica o estúdio?',
-    a: 'Rua Amâncio Leite, 59A, Boa Vista, Mossoró-RN — pertinho dos bairros 12 Anos e Nova Bethânia.',
+    a: 'Rua Amâncio Leite, 59A, Boa Vista, Mossoró-RN, pertinho dos bairros 12 Anos e Nova Bethânia.',
   },
   {
     q: 'Posso levar acompanhante?',
@@ -36,7 +36,7 @@ const FAQS = [
 
 const POLICY = [
   'Reserva garantida com sinal de R$ 40,00 via Pix (chave: merakibeautconcept@gmail.com), abatido do valor final do serviço.',
-  'Envie o comprovante pelo WhatsApp para confirmar seu horário — sem o comprovante, o horário não fica reservado.',
+  'Envie o comprovante pelo WhatsApp para confirmar seu horário. Sem o comprovante, o horário não fica reservado.',
   'Tolerância de atraso de até 10 minutos; após esse tempo, o atendimento pode ser comprometido.',
   'Em caso de cancelamento ou falta, o sinal não é reembolsável.',
   'Para remarcar, avise com pelo menos 48 horas de antecedência, sujeito à disponibilidade.',

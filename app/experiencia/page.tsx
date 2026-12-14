@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     canonical: '/experiencia',
   },
   openGraph: {
-    title: 'Experiência do Cliente | Meraki Beauty Concept — Mossoró-RN',
+    title: 'Experiência do Cliente | Meraki Beauty Concept, Mossoró-RN',
     description:
       'Muito além das unhas: um ambiente sensorial e acolhedor, com Netflix, Spotify, drinks de boas-vindas e aroma exclusivo no Boa Vista, Mossoró-RN.',
     url: '/experiencia',

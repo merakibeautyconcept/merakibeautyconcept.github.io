@@ -15,7 +15,7 @@ const SECTIONS: LegalSection[] = [
     paragraphs: [
       'Agendamento online: ao reservar um horário pelo nosso site, coletamos seu nome, e-mail e/ou telefone, além do serviço, data e horário escolhidos. Esse agendamento é processado pela plataforma Cal.com.',
       'WhatsApp e redes sociais: quando você chama a gente no WhatsApp ou no Instagram, recebemos seu nome, número de telefone e o conteúdo das mensagens que você envia.',
-      'Navegação no site: usamos o Google Analytics, o Microsoft Clarity e o Meta Pixel (para medir visitas e cliques e melhorar nossos anúncios no Instagram e Facebook) (mapas de calor e gravações anônimas de navegação, com dados sensíveis mascarados) para entender como as pessoas usam o site — páginas visitadas, tipo de aparelho, cidade aproximada e cliques em botões como "Agende agora" e WhatsApp. Esses dados são estatísticos e não identificam você pessoalmente.',
+      'Navegação no site: usamos o Google Analytics, o Microsoft Clarity e o Meta Pixel (para medir visitas e cliques e melhorar nossos anúncios no Instagram e Facebook) (mapas de calor e gravações anônimas de navegação, com dados sensíveis mascarados) para entender como as pessoas usam o site: páginas visitadas, tipo de aparelho, cidade aproximada e cliques em botões como "Agende agora" e WhatsApp. Esses dados são estatísticos e não identificam você pessoalmente.',
       'Mapa: a página inicial exibe um mapa do Google Maps, que pode coletar dados de navegação conforme a política de privacidade do Google.',
     ],
   },

@@ -56,7 +56,7 @@ export default function ExperienciaPage() {
               </span>
               <p className="text-white font-black text-xl md:text-3xl font-display">Conheça Nosso Espaço</p>
               <p className="text-white/80 text-sm md:text-base mt-2 max-w-md">
-                Vídeo em produção — em breve você faz um tour pelo estúdio sem sair daqui.
+                Vídeo em produção. Em breve você faz um tour pelo estúdio sem sair daqui.
               </p>
             </div>
           </motion.div>

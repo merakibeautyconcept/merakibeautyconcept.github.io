@@ -18,7 +18,7 @@ export default function GoogleMap() {
   return (
     <div className="relative h-full w-full">
       <iframe
-        title="Mapa — Meraki Beauty Concept, Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN"
+        title="Mapa da Meraki Beauty Concept, Rua Amâncio Leite, 59A, Boa Vista, Mossoró - RN"
         src={EMBED_SRC}
         className="h-full w-full border-0"
         loading="lazy"
