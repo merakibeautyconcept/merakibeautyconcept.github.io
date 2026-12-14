@@ -73,7 +73,7 @@ export default function ValePresenteSection() {
             Você escolhe o valor da recarga e ela agenda quando quiser: o cartão vale por <strong className="font-black">6 meses</strong> e pode ser usado em qualquer serviço da Meraki.
           </p>
           <p className="text-base md:text-lg text-slate-700 dark:text-slate-300 mb-10 leading-relaxed">
-            Adquira seu cartão presente recarregável: cartão + embalagem de presente por <strong className="font-black">R$ 15,00</strong>. O valor do cartão sai <strong className="font-black">grátis em recargas a partir de R$ 100,00</strong> 🤎✨
+            Adquira seu cartão presente recarregável: cartão + embalagem de presente por <strong className="font-black">R$ 15,00</strong>. O valor do cartão sai <strong className="font-black">inteiramente grátis em recargas a partir de R$ 200,00</strong> 🤎✨
           </p>
 
           <div className="space-y-4 mb-12">

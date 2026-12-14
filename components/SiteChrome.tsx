@@ -7,7 +7,6 @@ import { motion } from 'motion/react';
 const NAV = [
   { label: 'Início', href: '/' },
   { label: 'Serviços', href: '/servicos' },
-  { label: 'Experiência', href: '/experiencia' },
   { label: 'Vale Presente', href: '/#vale-presente' },
   { label: 'Sobre', href: '/#sobre' },
   { label: 'Agendamento', href: '/#agendamento' },

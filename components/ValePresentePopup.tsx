@@ -82,7 +82,7 @@ export default function ValePresentePopup() {
               />
               <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 bg-primary text-background-dark text-xs font-black uppercase tracking-widest px-3 py-1.5 rounded-full shadow-lg">
                 <Gift className="w-4 h-4" />
-                Vale Presente de Natal
+                Cartão Presente de Natal
               </span>
             </div>
 
@@ -105,7 +105,7 @@ export default function ValePresentePopup() {
                 </div>
               </div>
               <p className="text-slate-600 dark:text-slate-300 text-sm leading-relaxed mb-4">
-                Adquira seu cartão presente recarregável: cartão + embalagem <strong className="font-black">R$ 15,00</strong>. O valor do cartão sai <strong className="font-black">grátis em recargas a partir de R$ 100,00</strong> 🤎✨
+                Adquira seu cartão presente recarregável: cartão + embalagem <strong className="font-black">R$ 15,00</strong>. O valor do cartão sai <strong className="font-black">inteiramente grátis em recargas a partir de R$ 200,00</strong> 🤎✨
               </p>
               <p className="text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-widest mb-6">
                 Cartão recarregável · Validade de 6 meses

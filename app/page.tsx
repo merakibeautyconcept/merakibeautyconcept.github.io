@@ -63,10 +63,6 @@ export default function Home() {
                 Serviços
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
               </a>
-              <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="/experiencia">
-                Experiência
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
-              </a>
               <a className="text-sm font-bold text-white/80 hover:text-primary transition-colors relative group" href="#vale-presente">
                 Vale Presente
                 <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary transition-all group-hover:w-full"></span>
