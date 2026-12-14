@@ -30,7 +30,8 @@ const COMBOS: Combo[] = [
     ],
     duration: 'Alongamento: 3 a 4 horas · Manutenção: 2 a 3 horas, a cada 30 dias',
     price: 'R$ 310,00',
-    whatsappText: 'Olá! Quero saber mais sobre o combo Alongamento + Manutenção 🤎✨',
+    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais do combo Alongamento + Manutenção 🤎✨',
   },
   {
     title: 'Blindagem + Pedicure Essencial',
@@ -44,7 +45,8 @@ const COMBOS: Combo[] = [
     ],
     duration: '1 hora e 30 minutos a 2 horas e 30 minutos, na mesma visita',
     price: 'R$ 140,00',
-    whatsappText: 'Olá! Quero saber mais sobre o combo Blindagem + Pedicure Essencial 🤎✨',
+    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais do combo Blindagem + Pedicure Essencial 🤎✨',
   },
   {
     title: 'Quartzo Rosa Moment + Blindagem',
@@ -58,7 +60,8 @@ const COMBOS: Combo[] = [
     ],
     duration: '2 a 3 horas e 30 minutos, na mesma visita',
     price: 'R$ 240,00',
-    whatsappText: 'Olá! Quero saber mais sobre o combo Quartzo Rosa Moment + Blindagem 🤎✨',
+    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais do combo Quartzo Rosa Moment + Blindagem 🤎✨',
   },
 ];
 
@@ -84,7 +87,7 @@ function ComboCard({ combo }: { combo: Combo }) {
         />
       </div>
       <span className="inline-flex self-start items-center gap-1.5 bg-primary text-background-dark text-xs font-black uppercase tracking-widest px-3 py-1.5 rounded-full mb-4">
-        Combo Meraki
+        Mais Procurado
       </span>
       <h4 className="text-xl md:text-2xl font-black mb-4 text-slate-900 dark:text-white font-display">{combo.title}</h4>
       <p className="text-slate-600 dark:text-slate-400 text-sm md:text-base leading-relaxed">{combo.tagline}</p>
@@ -112,6 +115,7 @@ function ComboCard({ combo }: { combo: Combo }) {
           <div>
             <p className="font-bold text-slate-900 dark:text-white">Investimento</p>
             <p className="text-primary font-black text-lg">{combo.price}</p>
+            <p className="text-slate-500 dark:text-slate-400 text-xs">Valor somado dos serviços avulsos</p>
             {combo.incentive && (
               <p className="text-accent font-bold text-sm">{combo.incentive}</p>
             )}
@@ -119,13 +123,13 @@ function ComboCard({ combo }: { combo: Combo }) {
         </div>
       </div>
       <div className="mt-auto pt-6 flex gap-3">
-        <a href="#agendamento" className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 bg-primary text-background-dark px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all whitespace-nowrap">
+        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 bg-primary text-background-dark px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all whitespace-nowrap">
+          <MessageCircle className="w-4 h-4 shrink-0" />
+          Condições Especiais
+        </a>
+        <a href="#agendamento" className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 border-2 border-primary/50 text-slate-900 dark:text-white px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs hover:bg-primary/10 transition-all whitespace-nowrap">
           <Calendar className="w-4 h-4 shrink-0" />
           Agende agora
-        </a>
-        <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="flex-1 min-w-0 flex items-center justify-center gap-2 lg:gap-1.5 border-2 border-primary/50 text-slate-900 dark:text-white px-4 py-3 lg:px-2 lg:py-2.5 rounded-full font-black text-sm lg:text-xs hover:bg-primary/10 transition-all whitespace-nowrap">
-          <MessageCircle className="w-4 h-4 shrink-0" />
-          WhatsApp
         </a>
       </div>
     </motion.div>
@@ -142,11 +146,11 @@ export default function CombosSection() {
           viewport={{ once: true }}
           className="text-center mb-16 md:mb-24"
         >
-          <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Cuidado Completo</h2>
+          <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Os Mais Procurados</h2>
           <h3 className="text-4xl md:text-5xl font-black mb-4 text-slate-900 dark:text-white font-display">Combos Meraki</h3>
           <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
           <p className="text-base md:text-lg text-slate-600 dark:text-slate-300 mt-8 max-w-2xl mx-auto leading-relaxed">
-            Combinações pensadas para você viver a experiência inteira: mãos, pés e aquele tempo só seu, sem precisar escolher um cuidado só.
+            Os combos que as clientes mais procuram: combinações pensadas para você viver a experiência inteira — mãos, pés e aquele tempo só seu — com condições especiais para quem fecha o combo.
           </p>
         </motion.div>
 
