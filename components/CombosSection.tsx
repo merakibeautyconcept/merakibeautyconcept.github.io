@@ -30,8 +30,8 @@ const COMBOS: Combo[] = [
     ],
     duration: 'Alongamento: 3 a 4 horas · Manutenção: 2 a 3 horas, a cada 30 dias',
     price: 'R$ 310,00',
-    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
-    whatsappText: 'Olá! Quero saber as condições especiais do combo Alongamento + Manutenção 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Alongamento + Manutenção 🤎✨',
   },
   {
     title: 'Blindagem + Pedicure Essencial',
@@ -45,8 +45,8 @@ const COMBOS: Combo[] = [
     ],
     duration: '1 hora e 30 minutos a 2 horas e 30 minutos, na mesma visita',
     price: 'R$ 140,00',
-    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
-    whatsappText: 'Olá! Quero saber as condições especiais do combo Blindagem + Pedicure Essencial 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Blindagem + Pedicure Essencial 🤎✨',
   },
   {
     title: 'Quartzo Rosa Moment + Blindagem',
@@ -60,8 +60,8 @@ const COMBOS: Combo[] = [
     ],
     duration: '2 a 3 horas e 30 minutos, na mesma visita',
     price: 'R$ 240,00',
-    incentive: 'Condições especiais neste combo — consulte pelo WhatsApp 🤎✨',
-    whatsappText: 'Olá! Quero saber as condições especiais do combo Quartzo Rosa Moment + Blindagem 🤎✨',
+    incentive: 'Condições especiais de pagamento adquirindo o combo — consulte pelo WhatsApp 🤎✨',
+    whatsappText: 'Olá! Quero saber as condições especiais de pagamento do combo Quartzo Rosa Moment + Blindagem 🤎✨',
   },
 ];
 
