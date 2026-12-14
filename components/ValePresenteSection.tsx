@@ -32,7 +32,7 @@ export default function ValePresenteSection() {
           transition={{ duration: 1, ease: 'easeOut' }}
           className="relative"
         >
-          <div className="absolute -top-6 -left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
+          <div className="absolute -top-3 left-0 sm:-top-6 sm:-left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
           <div className="relative z-10 w-full aspect-[800/1229] max-w-md mx-auto md:max-w-none rounded-[2.5rem] overflow-hidden shadow-2xl -skew-y-1">
             <Image
               alt="Vale Presente Meraki Beauty Concept"
@@ -48,7 +48,7 @@ export default function ValePresenteSection() {
             whileInView={{ scale: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.5, type: 'spring' }}
-            className="absolute -bottom-10 -right-6 bg-primary p-6 md:p-8 rounded-3xl z-20 shadow-2xl flex items-center gap-4"
+            className="absolute -bottom-8 right-2 sm:-bottom-10 sm:-right-6 bg-primary p-5 sm:p-6 md:p-8 rounded-3xl z-20 shadow-2xl flex items-center gap-4"
           >
             <Gift className="text-background-dark w-10 h-10 shrink-0" />
             <div>

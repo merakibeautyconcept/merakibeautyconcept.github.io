@@ -63,7 +63,7 @@ export default function ExperienciaPage() {
         </div>
       </section>
 
-      <ExperienciaSection />
+      <ExperienciaSection hideHeading />
 
       {/* CTA */}
       <section className="py-16 md:py-20 px-4 bg-background-light dark:bg-background-dark">

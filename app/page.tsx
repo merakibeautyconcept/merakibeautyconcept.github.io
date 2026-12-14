@@ -243,7 +243,7 @@ export default function Home() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="relative"
           >
-            <div className="absolute -top-6 -left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
+            <div className="absolute -top-3 left-0 sm:-top-6 sm:-left-6 w-24 h-24 border-t-4 border-l-4 border-primary rounded-tl-3xl z-0"></div>
             <div className="relative z-10 w-full aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl skew-y-1">
               <Image 
                 alt="Equipe Meraki Beauty Concept" 
@@ -261,7 +261,7 @@ export default function Home() {
               whileInView={{ scale: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.5, type: "spring" }}
-              className="absolute -bottom-10 -right-6 bg-primary p-8 md:p-10 rounded-3xl z-20 shadow-2xl"
+              className="absolute -bottom-8 right-2 sm:-bottom-10 sm:-right-6 bg-primary p-6 sm:p-8 md:p-10 rounded-3xl z-20 shadow-2xl"
             >
               <p className="text-background-dark font-black text-4xl md:text-5xl">5,0</p>
               <p className="text-background-dark/80 font-bold text-xs md:text-sm uppercase tracking-tighter">Avaliação no Google</p>
@@ -356,7 +356,7 @@ export default function Home() {
             </a>
           </motion.div>
           
-          <div className="grid md:grid-cols-3 gap-8 md:gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
             {[
               { name: "Erica Daiana", role: "Cliente — Avaliação no Google", initial: "ED", text: "Maravilhoso atendimento, saí relaxada, um verdadeiro spa, amei 🥰" },
               { name: "Monyque Tavares", role: "Cliente — Avaliação no Google", initial: "MT", text: "O melhor salão de Mossoró. Atendimento vip, um verdadeiro momento para se conectar consigo mesmo e viver uma imersão de bons momentos. Técnicas exclusivas para cada demanda. A Meraki é um sentimento que todos merecem sentir!!", featured: true },
@@ -368,7 +368,7 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: idx * 0.2 }}
-                className={`bg-white/5 backdrop-blur-md border ${testimonial.featured ? 'border-primary' : 'border-white/10'} shadow-2xl p-10 rounded-[2rem] relative group lg:flex lg:flex-col lg:h-full`}
+                className={`bg-white/5 backdrop-blur-md border ${testimonial.featured ? 'border-primary' : 'border-white/10'} shadow-2xl p-6 sm:p-10 rounded-[2rem] relative group lg:flex lg:flex-col lg:h-full min-w-0`}
               >
                 <Quote className="text-primary/10 w-20 h-20 absolute top-6 right-6 rotate-180 group-hover:text-primary/20 transition-colors" />
                 <div className="flex gap-1 mb-6">
@@ -379,13 +379,13 @@ export default function Home() {
                 <p className="text-slate-300 italic mb-10 leading-relaxed relative z-10 text-base md:text-lg">
                   &quot;{testimonial.text}&quot;
                 </p>
-                <div className="flex items-center gap-5 lg:mt-auto">
-                  <div className="w-14 h-14 rounded-2xl bg-primary/20 flex items-center justify-center rotate-3 group-hover:rotate-0 transition-transform">
-                    <span className="font-black text-primary text-xl">{testimonial.initial}</span>
+                <div className="flex items-center gap-4 sm:gap-5 lg:mt-auto min-w-0">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-2xl bg-primary/20 flex items-center justify-center rotate-3 group-hover:rotate-0 transition-transform">
+                    <span className="font-black text-primary text-lg sm:text-xl">{testimonial.initial}</span>
                   </div>
-                  <div>
-                    <p className="font-black text-white text-lg">{testimonial.name}</p>
-                    <p className="text-xs font-bold text-primary uppercase tracking-widest whitespace-nowrap">{testimonial.role}</p>
+                  <div className="min-w-0">
+                    <p className="font-black text-white text-base sm:text-lg">{testimonial.name}</p>
+                    <p className="text-[11px] sm:text-xs font-bold text-primary uppercase tracking-wide sm:tracking-widest leading-snug">{testimonial.role}</p>
                   </div>
                 </div>
               </motion.div>
@@ -496,7 +496,6 @@ export default function Home() {
             <Image src="/assets/logo-white.png" alt="Meraki Beauty Concept" width={866} height={266} className="h-12 md:h-14 w-auto" />
             <div className="flex flex-wrap justify-center gap-10 text-sm font-bold text-white/60">
               <a className="hover:text-primary transition-colors" href="/servicos">Serviços</a>
-              <a className="hover:text-primary transition-colors" href="/experiencia">Experiência</a>
               <a className="hover:text-primary transition-colors" href="/termos">Termos de Uso</a>
               <a className="hover:text-primary transition-colors" href="/privacidade">Privacidade</a>
             </div>

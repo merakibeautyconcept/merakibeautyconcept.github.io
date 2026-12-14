@@ -25,23 +25,25 @@ const EXPERIENCIAS = [
   },
 ];
 
-export default function ExperienciaSection() {
+export default function ExperienciaSection({ hideHeading = false }: { hideHeading?: boolean }) {
   return (
     <section className="py-20 md:py-24 px-4 bg-background-dark overflow-hidden" id="experiencia">
       <div className="max-w-7xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          className="text-center mb-16 md:mb-24"
-        >
-          <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Muito Além das Unhas</h2>
-          <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">Experiência do Cliente</h3>
-          <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
-          <p className="text-base md:text-lg text-slate-300 mt-8 max-w-2xl mx-auto leading-relaxed">
-            Na Meraki, o cuidado começa antes da primeira pincelada: um ambiente sensorial, acolhedor e feito para o seu momento ser só seu.
-          </p>
-        </motion.div>
+        {!hideHeading && (
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center mb-16 md:mb-24"
+          >
+            <h2 className="text-primary font-bold tracking-widest uppercase text-xs md:text-sm mb-2">Muito Além das Unhas</h2>
+            <h3 className="text-4xl md:text-5xl font-black mb-4 text-white font-display">Experiência do Cliente</h3>
+            <div className="h-1.5 w-24 bg-primary mx-auto rounded-full"></div>
+            <p className="text-base md:text-lg text-slate-300 mt-8 max-w-2xl mx-auto leading-relaxed">
+              Na Meraki, o cuidado começa antes da primeira pincelada: um ambiente sensorial, acolhedor e feito para o seu momento ser só seu.
+            </p>
+          </motion.div>
+        )}
 
         <motion.div
           initial="hidden"
