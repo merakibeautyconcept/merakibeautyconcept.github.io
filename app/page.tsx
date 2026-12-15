@@ -29,6 +29,7 @@ import TriagemSection from '@/components/TriagemSection';
 import CombosSection from '@/components/CombosSection';
 import ValePresenteSection from '@/components/ValePresenteSection';
 import ValePresentePopup from '@/components/ValePresentePopup';
+import VideoConhecaNossoEspaco from '@/components/VideoConhecaNossoEspaco';
 
 const HERO_IMAGES = [
   "/assets/banner.jpg",
@@ -302,24 +303,16 @@ export default function Home() {
       {/* Video Section */}
       <section className="py-20 md:py-24 bg-background-light dark:bg-background-dark px-4 overflow-hidden">
         <div className="max-w-6xl mx-auto">
-          <motion.div 
-            initial={{ opacity: 0, scale: 0.8, rotate: -2 }}
-            whileInView={{ opacity: 1, scale: 1, rotate: 0 }}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 1, type: "spring" }}
-            className="relative aspect-video rounded-[3rem] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.5)] group"
+            transition={{ duration: 0.8 }}
+            className="text-center"
           >
-            <video
-              className="absolute inset-0 w-full h-full object-cover z-0"
-              src="/assets/espaco meraki.mp4"
-              poster="/assets/blindagem-em-gel.jpg"
-              controls
-              playsInline
-            />
-            <div className="absolute bottom-0 left-0 right-0 p-10 md:p-14 bg-gradient-to-t from-black/90 via-black/40 to-transparent z-10 pointer-events-none">
-              <h4 className="text-white text-2xl md:text-4xl font-black mb-2 font-display">Conheça Nosso Espaço</h4>
-              <p className="text-white/70 text-base md:text-lg">Uma experiência sensorial completa em Mossoró.</p>
-            </div>
+            <h4 className="text-slate-900 dark:text-white text-3xl md:text-4xl font-black mb-3 font-display">Conheça Nosso Espaço</h4>
+            <p className="text-slate-600 dark:text-slate-400 text-base md:text-lg max-w-xl mx-auto leading-relaxed mb-8">Uma experiência sensorial completa em Mossoró. Faça um tour pelo estúdio e sinta de perto o clima do seu momento Meraki.</p>
+            <VideoConhecaNossoEspaco />
           </motion.div>
         </div>
       </section>
