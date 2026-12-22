@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { Calendar, Clock, MessageCircle, Wallet } from 'lucide-react';
 import { motion } from 'motion/react';
 
-export type ServiceCategory = 'essenciais' | 'gel' | 'spa';
+export type ServiceCategory = 'essenciais' | 'gel' | 'spa' | 'maquiagem';
 
 export type ServiceMediaItem = { image?: string; video?: string };
 
@@ -38,6 +38,11 @@ export const CATEGORIES: { id: ServiceCategory; title: string; description: stri
     title: 'Experiências de Spa',
     description: 'Rituais de relaxamento e cuidado para os pés, com aromaterapia e sensorial. Um momento só seu.',
   },
+  {
+    id: 'maquiagem',
+    title: 'Maquiagem',
+    description: 'Beleza com intenção para o seu momento especial, com preparação de pele e acabamento que dura a festa inteira.',
+  },
 ];
 
 export const SERVICES: Service[] = [
@@ -60,6 +65,8 @@ export const SERVICES: Service[] = [
   { category: 'spa', media: [{ image: '/assets/jelly-spa-1.jpg' }, { image: '/assets/jelly-spa-3.jpg' }], title: 'Jelly Spa', tagline: 'Relaxamento e cuidado para os seus pés.', includes: ['Gel terapêutico', 'Óleos essenciais'], duration: '15 a 30 minutos', price: 'R$ 40,00' },
   { category: 'spa', media: [{ video: '/assets/reflexologia-vela-video.mp4' }, { video: '/assets/reflexologia-video.mp4' }, { video: '/assets/reflexologia-massagem-maos.mp4' }], title: 'Reflexologia', tagline: 'Terapia para alívio de dores e bem-estar.', includes: ['Massageadores', 'Massagem com as mãos', 'Velaterapia com vela de maracujá'], duration: '15 a 30 minutos', price: 'R$ 60,00' },
   { category: 'spa', video: '/assets/esfoliacao-hidratacao-video.mp4', title: 'Esfoliação + Hidratação', tagline: 'Pele renovada e nutrida, nos pés e nas mãos.', includes: ['Esfoliação (remove a pele morta)', 'Hidratação profunda'], duration: '15 a 30 minutos', price: 'R$ 30,00' },
+  // Maquiagem
+  { category: 'maquiagem', badge: 'Novo serviço', title: 'Maquiagem Social', tagline: 'Para eventos, ensaios e ocasiões especiais, com acabamento que dura a festa inteira.', includes: ['Preparação de pele', 'Maquiagem completa', 'Cílios postiços inclusos'], duration: '60 a 90 minutos', price: 'R$ 160,00' },
 ];
 
 export const HIGHLIGHT_TITLES = ['Blindagem em Gel', 'Quartzo Rosa Moment'];
